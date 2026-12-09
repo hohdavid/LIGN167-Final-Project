@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Premise-only entropy reading categories.}
+\label{tab:entropy_categories}
+\begin{tabular}{lrrrrl}
+\toprule
+category & n & human\_mean & model\_rating\_mean & model\_entropy\_mean & model \\
+\midrule
+single reading & 185.00 & 1.81 & 1.02 & 0.00 & opus-5.5 \\
+dominant (max p $\geq$ .9) & 11.00 & 2.82 & 1.76 & 0.35 & opus-5.5 \\
+intermediate & 12.00 & 2.69 & 1.36 & 0.76 & opus-5.5 \\
+balanced (max p $\leq$ .6) & 2.00 & 2.00 & 1.50 & 0.97 & opus-5.5 \\
+single reading & 36.00 & 1.58 & 1.04 & 0.00 & sonnet-5.5 \\
+dominant (max p $\geq$ .9) & 76.00 & 1.94 & 1.26 & 0.41 & sonnet-5.5 \\
+intermediate & 83.00 & 1.99 & 1.58 & 0.75 & sonnet-5.5 \\
+balanced (max p $\leq$ .6) & 15.00 & 2.15 & 1.60 & 1.02 & sonnet-5.5 \\
+single reading & 189.00 & 1.82 & 1.26 & 0.00 & gemini \\
+dominant (max p $\geq$ .9) & 13.00 & 2.81 & 2.10 & 0.36 & gemini \\
+intermediate & 8.00 & 2.62 & 2.08 & 0.64 & gemini \\
+balanced (max p $\leq$ .6) & -- & -- & -- & -- & gemini \\
+\bottomrule
+\end{tabular}
+\end{table}

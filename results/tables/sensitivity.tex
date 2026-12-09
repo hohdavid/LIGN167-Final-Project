@@ -1,0 +1,34 @@
+\begin{table}[t]
+\caption{Sensitivity: premise-flagged items plus group 0 vs. the full sample.}
+\label{tab:sensitivity}
+\begin{tabular}{llllrrrrlll}
+\toprule
+model & method & condition & target & rho\_full & rho\_subset & diff\_vs\_base\_full & diff\_vs\_base\_subset & beats\_full & beats\_subset & conclusion\_changed \\
+\midrule
+opus-5.5 & rating & premise & human & 0.35 & 0.34 & 0.06 & 0.05 & False & False & False \\
+opus-5.5 & rating & premise & linguist & 0.12 & 0.13 & -0.05 & 0.01 & False & False & True \\
+opus-5.5 & rating & paired & human & 0.22 & 0.23 & -0.07 & -0.06 & False & False & False \\
+opus-5.5 & rating & paired & linguist & 0.39 & 0.45 & 0.23 & 0.33 & False & True & True \\
+opus-5.5 & entropy & premise & human & 0.36 & 0.35 & 0.06 & 0.05 & False & False & False \\
+opus-5.5 & entropy & premise & linguist & 0.05 & 0.05 & -0.11 & -0.07 & False & False & False \\
+opus-5.5 & entropy & paired & human & 0.03 & 0.03 & -0.26 & -0.26 & False & False & False \\
+opus-5.5 & entropy & paired & linguist & 0.28 & 0.32 & 0.12 & 0.20 & False & False & False \\
+sonnet-5.5 & rating & premise & human & 0.28 & 0.25 & -0.01 & -0.04 & False & False & False \\
+sonnet-5.5 & rating & premise & linguist & 0.15 & 0.17 & -0.01 & 0.05 & False & False & True \\
+sonnet-5.5 & rating & paired & human & 0.23 & 0.21 & -0.06 & -0.08 & False & False & False \\
+sonnet-5.5 & rating & paired & linguist & 0.27 & 0.30 & 0.11 & 0.18 & False & False & False \\
+sonnet-5.5 & entropy & premise & human & 0.20 & 0.19 & -0.09 & -0.10 & False & False & False \\
+sonnet-5.5 & entropy & premise & linguist & 0.11 & 0.16 & -0.05 & 0.04 & False & False & True \\
+sonnet-5.5 & entropy & paired & human & 0.05 & 0.04 & -0.24 & -0.25 & False & False & False \\
+sonnet-5.5 & entropy & paired & linguist & 0.16 & 0.19 & -0.00 & 0.08 & False & False & True \\
+gemini & rating & premise & human & 0.36 & 0.33 & 0.07 & 0.04 & False & False & False \\
+gemini & rating & premise & linguist & 0.18 & 0.19 & 0.02 & 0.08 & False & False & False \\
+gemini & rating & paired & human & 0.24 & 0.22 & -0.05 & -0.07 & False & False & False \\
+gemini & rating & paired & linguist & 0.32 & 0.35 & 0.15 & 0.23 & False & False & False \\
+gemini & entropy & premise & human & 0.32 & 0.31 & 0.03 & 0.02 & False & False & False \\
+gemini & entropy & premise & linguist & 0.18 & 0.19 & 0.02 & 0.08 & False & False & False \\
+gemini & entropy & paired & human & 0.08 & 0.06 & -0.21 & -0.23 & False & False & False \\
+gemini & entropy & paired & linguist & 0.40 & 0.41 & 0.23 & 0.30 & False & True & True \\
+\bottomrule
+\end{tabular}
+\end{table}

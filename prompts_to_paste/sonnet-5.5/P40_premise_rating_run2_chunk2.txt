@@ -1,0 +1,97 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. Rate how ambiguous each one is: does it have more than one sensible reading, and how strongly do those readings compete? Judge each sentence on its own, with no surrounding context, and rate every sentence independently of the others.
+
+Scale:
+1 = Only one sensible reading.
+2 = Between 1 and 3.
+3 = A second reading exists, but one clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings; hard to pick one.
+
+Worked examples:
+
+"The bakery on Elm Street closes at six on Sundays."
+-> 1. Only one sensible reading. Nothing to choose between.
+
+"Jake stopped by the bank on his way to work."
+-> 3. 'Bank' could mean a river bank, but on the way to work the money bank clearly dominates. A second reading exists; one clearly wins.
+
+"Old men and women were asked to board the bus first."
+-> 4. Does 'old' apply to the women too? One reading is somewhat more likely, but the other is a real competitor.
+
+"Flying planes can be dangerous."
+-> 5. Two equally natural readings; there is no way to pick one.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q120: A study conducted by researchers at the University of Michigan found that people who consume a lot of fast food are more likely to be depressed.
+q030: My car has been making a strange noise for the past few days.
+q190: The purpose of this study is to investigate the relationship between parent-child attachment and empathy.
+q062: After the accident, she was unable to remember what had happened.
+q084: I find it difficult to believe that he was able to get the job done by himself.
+q182: It is my belief that the earth is round.
+q156: The new law will come into effect on January 1st.
+q033: The sun was setting behind the mountains.
+q075: The easiest way to solve the problem is to call a meeting.
+q080: The painting is not very good.
+q004: The government needs to be more transparent in order to gain the public's trust.
+q181: In spite of their best efforts, the doctors were unable to save the patient.
+q088: I'm going to have to ask you to leave.
+q048: In some cases, the company's treasurer may be authorized to borrow funds on behalf of the company.
+q052: It is possible that he will get the job.
+q184: She didn't want to give up her dream of becoming a doctor.
+q106: We can be sure that the future will be better than the present.
+q011: The proposal is that we increase our investment in the company by 10%.
+q095: I think that the new software is not very user-friendly.
+q168: We need to be able to adapt to the changing world around us.
+q180: All of the members of the team had to be replaced.
+q129: In spite of the cold weather, the flowers are blooming.
+q056: I can't believe that he ate an entire pizza by himself.
+q027: I was looking for my glasses and couldn't find them anywhere.
+q022: I am not trying to downplay the seriousness of the situation.
+q009: I'm not saying that it's going to be easy, but it's going to be worth it.
+q113: In many cases, an actor's career is likely to be determined by the role that he or she is best known for.
+q142: One purpose of the article is to discuss the pros and cons of the death penalty.
+q037: They're not close to a solution.
+q043: The cashier counted out the woman's change.
+q112: It is difficult to be a good role model for your children when you are not a good role model for yourself.
+q031: The company has been in trouble for some time, and its stock prices have been falling steadily.
+q020: I was brought up to believe that lying is wrong.
+q109: The novel was well-received by critics.
+q172: The school board is considering a proposal to increase the length of the school day.
+q017: The second question is whether the government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+q097: The novel has been praised for its insights into the human condition.
+q051: All things being equal, she would have chosen the job in New York.
+q193: The fact that there are many different types of glass is evidence that it is a popular material.
+q010: The United Nations has to have a system for monitoring compliance with human rights treaties.
+q143: The company's expansion plans are to open new stores in the US.
+q035: I'm not at all sure that I want to go.
+q118: I was not so much angry with her as I was disappointed.
+q138: They were not able to come to an agreement, so they parted ways.
+q135: If I had a lot of money, I would go on a vacation.
+q040: The company's profits have tripled since it began its expansion into new markets.
+q087: The study found that the use of the word "sucks" in daily conversation had doubled since 1990.
+q127: The school will be closed tomorrow due to the storm.
+q199: I was looking for my phone and then I realized it was in my hand.
+q110: The company has been asked to provide more information about the new product.
+q047: He has a meeting with his boss at 3:00 p.m.
+q058: I didn't have enough money to buy a new car.
+q026: The council has not provided any evidence that the building is unsafe.
+q111: I'm not saying that she's not beautiful.
+q174: The disease is passed on by the bite of an infected mosquito.
+q165: Even the best athletes have to practice regularly to stay in shape.
+q065: The company's success is dependent on its ability to attract and retain top talent.
+q206: We can't wait to see what will happen.
+q151: I'm trying to get a handle on this new software.
+q116: The rich are getting richer and the poor are getting poorer.
+q034: The data collected in the study showed that there was a correlation between sleep deprivation and poor grades.
+q019: The data show that the average American worker is better off than he was 40 years ago.
+q204: In most cases, the disease is not deadly.
+q102: I'm not sure I'm ready to make that kind of commitment.
+q104: I'm not sure I can do this.
+q146: If a person has a right to life, then that person has a right to the basic necessities of life.
+q153: The study found that children who were read to more frequently had better reading comprehension skills.
+q015: I am failing English.
+q161: It is hard to believe that a show that was once so popular is now struggling to find viewers.
+q059: It's not my problem.

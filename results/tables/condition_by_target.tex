@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{Condition x target: predicted differences with 95% CIs.}
+\label{tab:condition_by_target}
+\begin{tabular}{llrrrrrrrrrrrrr}
+\toprule
+model & method & rho\_premise\_human & rho\_premise\_linguist & rho\_paired\_human & rho\_paired\_linguist & d\_human & d\_human\_lo & d\_human\_hi & d\_ling & d\_ling\_lo & d\_ling\_hi & interaction & interaction\_lo & interaction\_hi \\
+\midrule
+opus-5.5 & rating & 0.35 & 0.12 & 0.22 & 0.39 & 0.13 & -0.05 & 0.30 & 0.28 & 0.11 & 0.44 & 0.41 & 0.17 & 0.64 \\
+opus-5.5 & entropy & 0.36 & 0.05 & 0.03 & 0.28 & 0.32 & 0.13 & 0.51 & 0.24 & 0.02 & 0.45 & 0.56 & 0.28 & 0.84 \\
+sonnet-5.5 & rating & 0.28 & 0.15 & 0.23 & 0.27 & 0.05 & -0.11 & 0.21 & 0.12 & -0.05 & 0.29 & 0.17 & -0.05 & 0.39 \\
+sonnet-5.5 & entropy & 0.20 & 0.11 & 0.05 & 0.16 & 0.15 & -0.02 & 0.32 & 0.05 & -0.12 & 0.22 & 0.20 & -0.04 & 0.44 \\
+gemini & rating & 0.36 & 0.18 & 0.24 & 0.32 & 0.12 & -0.04 & 0.27 & 0.13 & -0.03 & 0.31 & 0.25 & 0.00 & 0.51 \\
+gemini & entropy & 0.32 & 0.18 & 0.08 & 0.40 & 0.24 & 0.06 & 0.42 & 0.22 & 0.05 & 0.38 & 0.46 & 0.25 & 0.67 \\
+\bottomrule
+\end{tabular}
+\end{table}

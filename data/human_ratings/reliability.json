@@ -1,0 +1,98 @@
+{
+  "n_raters": 4,
+  "n_items": 210,
+  "krippendorff_alpha_ordinal": 0.08709583892425732,
+  "mean_pairwise_spearman": 0.2123235333817759,
+  "pairwise_spearman": [
+    {
+      "rater_a": "R1",
+      "rater_b": "R2",
+      "spearman": 0.15887368610048808
+    },
+    {
+      "rater_a": "R1",
+      "rater_b": "R3",
+      "spearman": 0.24224110641407415
+    },
+    {
+      "rater_a": "R1",
+      "rater_b": "R4",
+      "spearman": 0.34388228649815716
+    },
+    {
+      "rater_a": "R2",
+      "rater_b": "R3",
+      "spearman": 0.21809174071089582
+    },
+    {
+      "rater_a": "R2",
+      "rater_b": "R4",
+      "spearman": 0.09540337379300803
+    },
+    {
+      "rater_a": "R3",
+      "rater_b": "R4",
+      "spearman": 0.21544900677403214
+    }
+  ],
+  "rater_vs_rest": [
+    {
+      "rater": "R1",
+      "spearman_vs_rest": 0.32969288131435665
+    },
+    {
+      "rater": "R2",
+      "spearman_vs_rest": 0.19704956136620577
+    },
+    {
+      "rater": "R3",
+      "spearman_vs_rest": 0.3022688594219942
+    },
+    {
+      "rater": "R4",
+      "spearman_vs_rest": 0.32296124989959885
+    }
+  ],
+  "mean_rater_vs_rest": 0.2879931380005389,
+  "test_retest": [
+    {
+      "rater": "R1",
+      "n_pairs": 10,
+      "spearman": 0.6692657668420422,
+      "exact_agreement": 0.6,
+      "within_one": 0.8,
+      "mean_abs_diff": 0.6
+    },
+    {
+      "rater": "R2",
+      "n_pairs": 10,
+      "spearman": 0.6933609117949814,
+      "exact_agreement": 0.5,
+      "within_one": 1.0,
+      "mean_abs_diff": 0.5
+    },
+    {
+      "rater": "R3",
+      "n_pairs": 10,
+      "spearman": 0.9861111111111112,
+      "exact_agreement": 0.9,
+      "within_one": 1.0,
+      "mean_abs_diff": 0.1
+    },
+    {
+      "rater": "R4",
+      "n_pairs": 10,
+      "spearman": 0.6666666666666666,
+      "exact_agreement": 0.9,
+      "within_one": 0.9,
+      "mean_abs_diff": 0.2
+    }
+  ],
+  "raters": [
+    "R1",
+    "R2",
+    "R3",
+    "R4"
+  ],
+  "synthetic": false
+}

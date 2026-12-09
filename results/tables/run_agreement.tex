@@ -1,0 +1,16 @@
+\begin{table}[t]
+\caption{Agreement between the 3 rating runs per model and condition.}
+\label{tab:run_agreement}
+\begin{tabular}{llrrrr}
+\toprule
+model & condition & n\_runs & mean\_pairwise\_spearman & krippendorff\_alpha\_ordinal & exact\_agreement\_all\_runs \\
+\midrule
+gemini & paired & 3 & 0.56 & 0.55 & 0.48 \\
+gemini & premise & 3 & 0.48 & 0.44 & 0.56 \\
+opus-5.5 & paired & 3 & 0.72 & 0.70 & 0.55 \\
+opus-5.5 & premise & 3 & 0.63 & 0.62 & 0.91 \\
+sonnet-5.5 & paired & 3 & 0.50 & 0.47 & 0.45 \\
+sonnet-5.5 & premise & 3 & 0.55 & 0.52 & 0.61 \\
+\bottomrule
+\end{tabular}
+\end{table}

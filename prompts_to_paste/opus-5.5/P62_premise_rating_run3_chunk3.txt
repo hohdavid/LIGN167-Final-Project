@@ -1,0 +1,97 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. Rate how ambiguous each one is: does it have more than one sensible reading, and how strongly do those readings compete? Judge each sentence on its own, with no surrounding context, and rate every sentence independently of the others.
+
+Scale:
+1 = Only one sensible reading.
+2 = Between 1 and 3.
+3 = A second reading exists, but one clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings; hard to pick one.
+
+Worked examples:
+
+"The bakery on Elm Street closes at six on Sundays."
+-> 1. Only one sensible reading. Nothing to choose between.
+
+"Jake stopped by the bank on his way to work."
+-> 3. 'Bank' could mean a river bank, but on the way to work the money bank clearly dominates. A second reading exists; one clearly wins.
+
+"Old men and women were asked to board the bus first."
+-> 4. Does 'old' apply to the women too? One reading is somewhat more likely, but the other is a real competitor.
+
+"Flying planes can be dangerous."
+-> 5. Two equally natural readings; there is no way to pick one.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q055: It is estimated that as many as 20% of the population may suffer from some form of color blindness.
+q158: In spite of the evidence, the lawyer argued that his client was not guilty.
+q179: It is a good idea to save money.
+q182: It is my belief that the earth is round.
+q092: The amendment made by this section shall take effect on the date of enactment of this Act.
+q155: In the absence of the relevant facts, it is impossible to say whether or not the man is dead.
+q059: It's not my problem.
+q136: All I want for Christmas is a new pair of shoes.
+q162: At first glance, it may appear that the two paintings are similar.
+q103: I was one of the best students in my class.
+q206: We can't wait to see what will happen.
+q071: My teacher is grading my paper, and I'm anxious about what she'll say.
+q022: I am not trying to downplay the seriousness of the situation.
+q137: The cashier counted the money and then handed it back to the customer.
+q202: I wanted to believe him, but I just couldn't.
+q094: I will write a book.
+q148: The strategic plan should be flexible enough to accommodate changes in the company's goals.
+q208: I'm getting a little sick of your complaints.
+q175: I've been waiting for this day for years.
+q036: They were driving too fast, and they got pulled over.
+q079: The company is looking for a new CEO.
+q058: I didn't have enough money to buy a new car.
+q132: It's raining.
+q001: I'm not sure if I understand.
+q113: In many cases, an actor's career is likely to be determined by the role that he or she is best known for.
+q138: They were not able to come to an agreement, so they parted ways.
+q142: One purpose of the article is to discuss the pros and cons of the death penalty.
+q091: He didn't mean to hurt her feelings.
+q089: In many ways, the American Revolution was a direct result of the Seven Years' War.
+q030: My car has been making a strange noise for the past few days.
+q044: The animal was not injured in the accident.
+q067: We will be able to increase our production by 10 percent if we can get the additional machinery.
+q049: It is not clear that a one-size-fits-all approach is the best way to deal with the problem.
+q117: Social media has been shown to have a negative effect on self-esteem.
+q183: The company's new product is projected to increase sales by 20%.
+q184: She didn't want to give up her dream of becoming a doctor.
+q050: The research shows that happy people are more likely to be successful.
+q196: The good news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+q153: The study found that children who were read to more frequently had better reading comprehension skills.
+q191: The effects of the disease are not yet fully understood.
+q210: We need to come together and end this violence.
+q075: The easiest way to solve the problem is to call a meeting.
+q119: The athlete was very dehydrated after the race.
+q037: They're not close to a solution.
+q061: A study by the American Academy of Pediatrics found that many parents are reluctant to have their children vaccinated.
+q062: After the accident, she was unable to remember what had happened.
+q134: They arrived at the hotel at 3 PM.
+q004: The government needs to be more transparent in order to gain the public's trust.
+q168: We need to be able to adapt to the changing world around us.
+q106: We can be sure that the future will be better than the present.
+q016: It is getting more and more difficult to find a job that pays well and offers good working conditions.
+q176: They are not the kind of people who would take advantage of a situation like this.
+q124: I don't think so.
+q021: It is difficult to believe that the author of such a masterpiece could have been only twenty-three years old when he wrote it.
+q115: The economy is in a recession, and the stock market is crashing.
+q144: He didn't see the big picture.
+q017: The second question is whether the government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+q147: It's hard to say.
+q065: The company's success is dependent on its ability to attract and retain top talent.
+q054: In a recent study, a team of economists from the University of Chicago and the University of Pennsylvania estimated that a change in interest rates of 0.5 percent would have a large effect on consumer spending.
+q126: In spite of the recession, many people are still going out to eat at restaurants.
+q160: I can't believe I won the lottery!
+q102: I'm not sure I'm ready to make that kind of commitment.
+q088: I'm going to have to ask you to leave.
+q201: In the story, the protagonist tries to save the world from destruction.
+q039: Because of the drought, the city's water supply will run out in two months.
+q192: The new hospital is close to the interstate, making it easy for patients to get there.
+q083: It was important to her that she finish the project on time.
+q110: The company has been asked to provide more information about the new product.
+q128: The main goal is to find a cure for cancer.

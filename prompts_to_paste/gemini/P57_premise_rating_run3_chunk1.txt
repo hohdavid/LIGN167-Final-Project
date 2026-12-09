@@ -1,0 +1,97 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. Rate how ambiguous each one is: does it have more than one sensible reading, and how strongly do those readings compete? Judge each sentence on its own, with no surrounding context, and rate every sentence independently of the others.
+
+Scale:
+1 = Only one sensible reading.
+2 = Between 1 and 3.
+3 = A second reading exists, but one clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings; hard to pick one.
+
+Worked examples:
+
+"The bakery on Elm Street closes at six on Sundays."
+-> 1. Only one sensible reading. Nothing to choose between.
+
+"Jake stopped by the bank on his way to work."
+-> 3. 'Bank' could mean a river bank, but on the way to work the money bank clearly dominates. A second reading exists; one clearly wins.
+
+"Old men and women were asked to board the bus first."
+-> 4. Does 'old' apply to the women too? One reading is somewhat more likely, but the other is a real competitor.
+
+"Flying planes can be dangerous."
+-> 5. Two equally natural readings; there is no way to pick one.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q014: The doctor told me that I had a rare disease.
+q104: I'm not sure I can do this.
+q140: I have to complete this report by 5 p.m.
+q034: The data collected in the study showed that there was a correlation between sleep deprivation and poor grades.
+q112: It is difficult to be a good role model for your children when you are not a good role model for yourself.
+q159: I'm like a fish out of water.
+q002: In the 1970s, the upper floors of the building were converted into apartments.
+q078: The crowd turned to the man on the stage.
+q006: It is not clear whether the city will be able to attract enough businesses to fill all the available space.
+q125: It is not surprising that many people find fault with the government.
+q186: I have one of the best jobs in the world.
+q048: In some cases, the company's treasurer may be authorized to borrow funds on behalf of the company.
+q177: In a recent study, it was shown that people who eat breakfast are less likely to be obese.
+q193: The fact that there are many different types of glass is evidence that it is a popular material.
+q151: I'm trying to get a handle on this new software.
+q157: I don't know why she's always late.
+q154: I looked down at my feet, then up at the sky.
+q046: It is a popular belief that extraterrestrial life exists in our universe.
+q051: All things being equal, she would have chosen the job in New York.
+q203: In general relativity, a black hole is a region of spacetime from which nothing, not even light, can escape.
+q199: I was looking for my phone and then I realized it was in my hand.
+q084: I find it difficult to believe that he was able to get the job done by himself.
+q015: I am failing English.
+q207: They were close to finding a cure for the disease.
+q007: The novel was turned into a movie that was a huge success.
+q187: He was relieved.
+q195: She didn't so much mind the noise as the fact that it was coming from his room.
+q093: It was as if the darkness was a physical thing, like a thick fog.
+q169: The first step to take if you want to improve your writing is to read more.
+q188: The theory that the decrease in demand for goods and services is the primary cause of the decrease in the employment rate has not been supported by the evidence.
+q198: Of course not.
+q080: The painting is not very good.
+q057: The aim of the study was to improve the understanding of the factors that influence students' decisions to study abroad.
+q047: He has a meeting with his boss at 3:00 p.m.
+q073: The school district has to adopt a balanced budget.
+q098: I have a lot of friends who are artists.
+q123: The boy had trouble hearing out of his left ear.
+q190: The purpose of this study is to investigate the relationship between parent-child attachment and empathy.
+q141: They will also be asked to decide whether the verdict should be set aside.
+q178: In this village, there is a belief that if you leave a baby alone in the forest, the fairies will take it.
+q164: It's not too late to change your mind.
+q200: We should always be grateful for what we have.
+q013: I'm afraid the cat was hit by a car.
+q146: If a person has a right to life, then that person has a right to the basic necessities of life.
+q033: The sun was setting behind the mountains.
+q167: It is not unusual for people to move to a new city for a job.
+q045: They never suspected that their new babysitter was a murderer.
+q174: The disease is passed on by the bite of an infected mosquito.
+q122: The coffee beans are roasted and then ground up before being brewed.
+q129: In spite of the cold weather, the flowers are blooming.
+q063: He says that he is not interested in the money.
+q185: I don't think that we can blame them for their decision.
+q099: We can use this definition to help us see when we are acting selfishly.
+q056: I can't believe that he ate an entire pizza by himself.
+q173: The recent increase in violence is a result of the economic recession.
+q076: It is not the case that I do not want to help.
+q077: I will be out of the office for the next two weeks on vacation.
+q121: The decrease in availability of jobs is due to the decrease in funding.
+q118: I was not so much angry with her as I was disappointed.
+q072: It is important to remember that you are not alone.
+q170: I'm not quite sure what I want to do with my life.
+q066: If you want to improve your health, you need to eat more vegetables.
+q011: The proposal is that we increase our investment in the company by 10%.
+q087: The study found that the use of the word "sucks" in daily conversation had doubled since 1990.
+q205: The report provides detailed evidence of the progress made in the last year.
+q105: The coffee spilled all over the pristine white tablecloth.
+q139: The night sky was so clear that it was as if you could reach up and touch the stars.
+q172: The school board is considering a proposal to increase the length of the school day.
+q096: I don't think that the restaurant is very clean.
+q005: It is clear that our current education system is not preparing students for the real world.

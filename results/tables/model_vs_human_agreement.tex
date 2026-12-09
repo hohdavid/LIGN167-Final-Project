@@ -1,0 +1,14 @@
+\begin{table}[t]
+\caption{Mean pairwise Spearman among models vs. among human raters.}
+\label{tab:model_vs_human_agreement}
+\begin{tabular}{lrrrrlrrr}
+\toprule
+set & n\_pairs & mean\_pairwise\_rho & lo & hi & pairs & diff\_vs\_humans & diff\_lo & diff\_hi \\
+\midrule
+human raters (single ratings) & 6 & 0.21 & 0.13 & 0.29 & R1-R2: 0.16; R1-R3: 0.24; R1-R4: 0.34; R2-R3: 0.22; R2-R4: 0.10; R3-R4: 0.22 & -- & -- & -- \\
+models: premise rating, mean of 3 runs & 3 & 0.44 & 0.35 & 0.52 & opus-5.5-sonnet-5.5: 0.42; opus-5.5-gemini: 0.47; sonnet-5.5-gemini: 0.43 & 0.23 & 0.10 & 0.34 \\
+models: premise rating, run 1 only & 3 & 0.32 & 0.20 & 0.42 & opus-5.5-sonnet-5.5: 0.22; opus-5.5-gemini: 0.33; sonnet-5.5-gemini: 0.40 & 0.11 & -0.03 & 0.24 \\
+models: premise entropy & 3 & 0.29 & 0.18 & 0.39 & opus-5.5-sonnet-5.5: 0.29; opus-5.5-gemini: 0.46; sonnet-5.5-gemini: 0.12 & 0.08 & -0.07 & 0.22 \\
+\bottomrule
+\end{tabular}
+\end{table}

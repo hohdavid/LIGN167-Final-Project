@@ -1,0 +1,97 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. Rate how ambiguous each one is: does it have more than one sensible reading, and how strongly do those readings compete? Judge each sentence on its own, with no surrounding context, and rate every sentence independently of the others.
+
+Scale:
+1 = Only one sensible reading.
+2 = Between 1 and 3.
+3 = A second reading exists, but one clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings; hard to pick one.
+
+Worked examples:
+
+"The bakery on Elm Street closes at six on Sundays."
+-> 1. Only one sensible reading. Nothing to choose between.
+
+"Jake stopped by the bank on his way to work."
+-> 3. 'Bank' could mean a river bank, but on the way to work the money bank clearly dominates. A second reading exists; one clearly wins.
+
+"Old men and women were asked to board the bus first."
+-> 4. Does 'old' apply to the women too? One reading is somewhat more likely, but the other is a real competitor.
+
+"Flying planes can be dangerous."
+-> 5. Two equally natural readings; there is no way to pick one.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q028: I'm not very concerned about it.
+q069: I wonder if the store is open.
+q131: The fact that he was able to do it without any training is a testament to his natural ability.
+q133: The analysis makes the assumption that there is no change in government policy.
+q042: The schoolteacher is a very important figure in a child's life.
+q040: The company's profits have tripled since it began its expansion into new markets.
+q090: John was not at home, and so I couldn't give him the message.
+q019: The data show that the average American worker is better off than he was 40 years ago.
+q156: The new law will come into effect on January 1st.
+q150: I was so exhausted from my work that I didn't have the energy to go to the gym.
+q027: I was looking for my glasses and couldn't find them anywhere.
+q108: I don't think that online learning can replace traditional learning.
+q114: They will be working hard all day long.
+q060: I'm not sure if I'm ready to make that commitment.
+q020: I was brought up to believe that lying is wrong.
+q024: It is important to remember that every patient is different.
+q010: The United Nations has to have a system for monitoring compliance with human rights treaties.
+q082: We should study the data and make a decision.
+q095: I think that the new software is not very user-friendly.
+q197: I am afraid that the meeting tomorrow will be canceled.
+q194: The use of the machines is not necessarily restricted to authorized personnel.
+q101: A new study suggests that the decline in the number of family farms has led to a decline in the quality of life in rural communities.
+q209: I have been going to the same barber for the past year.
+q165: Even the best athletes have to practice regularly to stay in shape.
+q180: All of the members of the team had to be replaced.
+q052: It is possible that he will get the job.
+q189: The poet often uses vivid imagery to create strong feelings in the reader.
+q009: I'm not saying that it's going to be easy, but it's going to be worth it.
+q107: The vote was close because many people were undecided.
+q038: I am happy to report that the company's financial situation has improved greatly.
+q035: I'm not at all sure that I want to go.
+q145: A recent study found that people who regularly eat fish are less likely to develop Alzheimer's disease.
+q031: The company has been in trouble for some time, and its stock prices have been falling steadily.
+q085: They discovered that the plant had, for the first time, produced a new type of flower.
+q029: I heard that the cat was stuck in the tree.
+q097: The novel has been praised for its insights into the human condition.
+q120: A study conducted by researchers at the University of Michigan found that people who consume a lot of fast food are more likely to be depressed.
+q032: The union and the company have not been able to agree on a new contract.
+q026: The council has not provided any evidence that the building is unsafe.
+q116: The rich are getting richer and the poor are getting poorer.
+q166: He would be a great president if he was more level-headed.
+q043: The cashier counted out the woman's change.
+q109: The novel was well-received by critics.
+q181: In spite of their best efforts, the doctors were unable to save the patient.
+q086: It's hard to tell what the consequences will be.
+q053: It was not until the 17th century that the city began to grow rapidly.
+q023: I don't think we should have to pay for their mistakes.
+q070: We should all be careful not to judge people by their appearances.
+q135: If I had a lot of money, I would go on a vacation.
+q171: I can't help but wonder what would have happened if I had made different choices.
+q152: The cashier counted the money and then handed it back to me.
+q025: The number of visitors to the website has increased.
+q064: In this study, we sought to determine the extent to which people use social media.
+q149: We cannot simply sit by and watch as the world around us crumbles.
+q041: The mere fact that the accused was not at the scene of the crime is not enough to prove innocence.
+q130: This isn't just a simple task.
+q163: I always feel more comfortable when I am at home.
+q161: It is hard to believe that a show that was once so popular is now struggling to find viewers.
+q003: The restaurant was very noisy, and the service was terrible.
+q127: The school will be closed tomorrow due to the storm.
+q100: The workers went on strike because they were not being paid enough.
+q018: I am confident that we will be able to achieve our goal.
+q081: The poet had been living in the city for two years, but it was as if he had never left his hometown.
+q204: In most cases, the disease is not deadly.
+q012: The coffee was so hot that it burned his tongue.
+q143: The company's expansion plans are to open new stores in the US.
+q111: I'm not saying that she's not beautiful.
+q068: I'm not going to the party because I don't know anyone there.
+q074: I wonder how he got the job.
+q008: I'm sorry, but I don't think I can help you.

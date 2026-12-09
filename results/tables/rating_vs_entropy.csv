@@ -1,0 +1,7 @@
+model,condition,spearman_rating_entropy
+opus-5.5,premise,0.6200322253694232
+opus-5.5,paired,0.6354027199347632
+sonnet-5.5,premise,0.5124830871347649
+sonnet-5.5,paired,0.4239062976780549
+gemini,premise,0.3698401524068883
+gemini,paired,0.561772745312725

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Correlation of LLM scores with per-item SD of human ratings (raw and partial, controlling for the mean).}
+\label{tab:human_disagreement_target}
+\begin{tabular}{lllrrrrrr}
+\toprule
+model & method & condition & rho\_with\_sd & lo & hi & partial\_rho\_given\_mean & partial\_lo & partial\_hi \\
+\midrule
+opus-5.5 & rating & premise & 0.27 & 0.13 & 0.39 & 0.03 & -0.11 & 0.16 \\
+opus-5.5 & rating & paired & 0.06 & -0.08 & 0.20 & -0.14 & -0.27 & -0.01 \\
+opus-5.5 & entropy & premise & 0.26 & 0.14 & 0.38 & 0.01 & -0.14 & 0.15 \\
+opus-5.5 & entropy & paired & -0.12 & -0.25 & 0.02 & -0.20 & -0.33 & -0.06 \\
+sonnet-5.5 & rating & premise & 0.20 & 0.06 & 0.33 & 0.00 & -0.13 & 0.13 \\
+sonnet-5.5 & rating & paired & 0.12 & -0.02 & 0.26 & -0.07 & -0.21 & 0.08 \\
+sonnet-5.5 & entropy & premise & 0.10 & -0.04 & 0.23 & -0.06 & -0.20 & 0.07 \\
+sonnet-5.5 & entropy & paired & 0.02 & -0.11 & 0.15 & -0.02 & -0.16 & 0.11 \\
+gemini & rating & premise & 0.23 & 0.09 & 0.36 & -0.04 & -0.19 & 0.11 \\
+gemini & rating & paired & 0.10 & -0.03 & 0.23 & -0.11 & -0.25 & 0.04 \\
+gemini & entropy & premise & 0.24 & 0.09 & 0.37 & 0.02 & -0.14 & 0.16 \\
+gemini & entropy & paired & -0.05 & -0.18 & 0.09 & -0.15 & -0.28 & -0.02 \\
+\bottomrule
+\end{tabular}
+\end{table}

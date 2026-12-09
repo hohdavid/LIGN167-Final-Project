@@ -1,0 +1,21 @@
+item_id,premise,group,human_mean,linguist,rank_diff_mean,models_agree_on_direction,rating_opus-5.5,rating_sonnet-5.5,rating_gemini,direction
+q180,All of the members of the team had to be replaced.,2,1.25,2.0,0.7365079365079366,True,2.0,1.6666666666666667,2.0,models > humans
+q120,A study conducted by researchers at the University of Michigan found that people who consume a lot of fast food are more likely to be depressed.,2,1.0,2.0,0.7198412698412698,True,1.0,2.0,2.0,models > humans
+q108,I don't think that online learning can replace traditional learning.,0,1.25,0.0,0.6261904761904762,True,1.3333333333333333,1.6666666666666667,1.3333333333333333,models > humans
+q048,"In some cases, the company's treasurer may be authorized to borrow funds on behalf of the company.",1,1.25,1.0,0.5738095238095239,True,1.0,2.0,1.6666666666666667,models > humans
+q085,"They discovered that the plant had, for the first time, produced a new type of flower.",1,1.5,1.0,0.5579365079365078,True,1.3333333333333333,2.0,2.3333333333333335,models > humans
+q039,"Because of the drought, the city's water supply will run out in two months.",1,1.0,1.0,0.530952380952381,True,1.0,1.3333333333333333,1.3333333333333333,models > humans
+q058,I didn't have enough money to buy a new car.,2,1.25,2.0,0.5047619047619049,True,1.0,1.3333333333333333,2.0,models > humans
+q050,The research shows that happy people are more likely to be successful.,2,1.25,2.0,0.4753968253968255,True,1.0,1.3333333333333333,1.6666666666666667,models > humans
+q177,"In a recent study, it was shown that people who eat breakfast are less likely to be obese.",0,1.25,0.0,0.4698412698412699,True,1.0,1.6666666666666667,1.3333333333333333,models > humans
+q145,A recent study found that people who regularly eat fish are less likely to develop Alzheimer's disease.,1,1.25,1.0,0.4698412698412699,True,1.0,1.6666666666666667,1.3333333333333333,models > humans
+q171,I can't help but wonder what would have happened if I had made different choices.,0,3.0,0.0,-0.5976190476190476,True,1.0,1.0,1.0,humans > models
+q059,It's not my problem.,0,3.75,0.0,-0.5428571428571428,True,1.0,1.0,1.3333333333333333,humans > models
+q020,I was brought up to believe that lying is wrong.,0,3.25,0.0,-0.5214285714285714,True,1.0,1.3333333333333333,1.0,humans > models
+q161,It is hard to believe that a show that was once so popular is now struggling to find viewers.,2,2.5,2.0,-0.4976190476190476,True,1.0,1.0,1.0,humans > models
+q125,It is not surprising that many people find fault with the government.,0,2.5,0.0,-0.4976190476190476,True,1.0,1.0,1.0,humans > models
+q035,I'm not at all sure that I want to go.,2,3.0,2.0,-0.48333333333333334,True,1.0,1.3333333333333333,1.0,humans > models
+q042,The schoolteacher is a very important figure in a child's life.,0,2.75,0.0,-0.43809523809523815,True,1.0,1.3333333333333333,1.0,humans > models
+q210,We need to come together and end this violence.,1,2.75,1.0,-0.42619047619047623,True,1.0,1.0,1.3333333333333333,humans > models
+q091,He didn't mean to hurt her feelings.,2,2.75,2.0,-0.42619047619047623,True,1.0,1.0,1.3333333333333333,humans > models
+q036,"They were driving too fast, and they got pulled over.",2,3.25,2.0,-0.41904761904761906,True,1.0,1.0,2.0,humans > models

@@ -1,0 +1,2 @@
+n_pairs,linguists_per_pair,label,fleiss_kappa,kappa_lo,kappa_hi,percent_agreement,agreement_lo,agreement_hi,chance_agreement,share_ambiguous_labels,pairs_both_ambiguous,pairs_split,pairs_neither_ambiguous,n_boot
+1952,2,gave more than one NLI label (yes/no),0.0821801191819602,0.0358243830622259,0.12805834054825077,61.065573770491795,58.91393442622951,63.2172131147541,57.579447729105084,0.305327868852459,216,760,976,10000

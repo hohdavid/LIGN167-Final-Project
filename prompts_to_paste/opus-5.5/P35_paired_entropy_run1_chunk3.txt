@@ -1,0 +1,289 @@
+This is a linguistics study on ambiguity in natural language inference. Below are 70 items, each a PREMISE and a HYPOTHESIS. For each item, list the distinct plausible readings of the PREMISE that an ordinary English speaker might take from it. Give each reading (a) the probability that a reader would understand the premise that way (the probabilities for one item should sum to 1), and (b) the relationship of the hypothesis to the premise under that reading: "entailment" (the hypothesis follows), "neutral" (left open) or "contradiction". If the premise has only one sensible reading, list just that reading with p = 1. Count only readings that differ in meaning. Give at most 5 readings per item and describe each in at most 15 words.
+
+Example: Premise: "Jake stopped by the bank on his way to work." Hypothesis: "Jake ran a financial errand before work." ->
+{"id": "q000", "readings": [{"reading": "He visited a financial bank.", "p": 0.92, "label": "entailment"}, {"reading": "He stopped at a river bank.", "p": 0.08, "label": "contradiction"}]}
+
+Answer format: [{"id": "q001", "readings": [{"reading": "...", "p": 0.7, "label": "entailment"}, {"reading": "...", "p": 0.3, "label": "neutral"}]}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Items:
+
+q168
+Premise: We need to be able to adapt to the changing world around us.
+Hypothesis: The world is constantly changing, and we need to change with it.
+
+q119
+Premise: The athlete was very dehydrated after the race.
+Hypothesis: The athlete had lost a lot of fluids during the race.
+
+q059
+Premise: It's not my problem.
+Hypothesis: It's not my concern.
+
+q064
+Premise: In this study, we sought to determine the extent to which people use social media.
+Hypothesis: In this study, we sought to determine the extent to which people use traditional media.
+
+q189
+Premise: The poet often uses vivid imagery to create strong feelings in the reader.
+Hypothesis: The poet often uses simple language to create strong feelings in the reader.
+
+q201
+Premise: In the story, the protagonist tries to save the world from destruction.
+Hypothesis: The world is in danger of destruction.
+
+q057
+Premise: The aim of the study was to improve the understanding of the factors that influence students' decisions to study abroad.
+Hypothesis: The aim of the study was to determine the factors that influence students' decisions to study abroad.
+
+q132
+Premise: It's raining.
+Hypothesis: The ground is wet.
+
+q054
+Premise: In a recent study, a team of economists from the University of Chicago and the University of Pennsylvania estimated that a change in interest rates of 0.5 percent would have a large effect on consumer spending.
+Hypothesis: A 0.5 percent change in interest rates would have a large effect on consumer spending.
+
+q111
+Premise: I'm not saying that she's not beautiful.
+Hypothesis: She's beautiful.
+
+q152
+Premise: The cashier counted the money and then handed it back to me.
+Hypothesis: I handed the cashier the money.
+
+q086
+Premise: It's hard to tell what the consequences will be.
+Hypothesis: I don't know what the consequences will be.
+
+q089
+Premise: In many ways, the American Revolution was a direct result of the Seven Years' War.
+Hypothesis: The Seven Years' War was not the only reason for the American Revolution.
+
+q105
+Premise: The coffee spilled all over the pristine white tablecloth.
+Hypothesis: The tablecloth was pristine white before the coffee spilled all over it.
+
+q155
+Premise: In the absence of the relevant facts, it is impossible to say whether or not the man is dead.
+Hypothesis: It is possible to say whether or not the man is alive.
+
+q081
+Premise: The poet had been living in the city for two years, but it was as if he had never left his hometown.
+Hypothesis: The poet had never left his hometown.
+
+q088
+Premise: I'm going to have to ask you to leave.
+Hypothesis: You're not allowed to be here.
+
+q138
+Premise: They were not able to come to an agreement, so they parted ways.
+Hypothesis: They parted ways because they could not come to an agreement.
+
+q096
+Premise: I don't think that the restaurant is very clean.
+Hypothesis: I think the restaurant is dirty.
+
+q078
+Premise: The crowd turned to the man on the stage.
+Hypothesis: The crowd looked at the man on the stage.
+
+q046
+Premise: It is a popular belief that extraterrestrial life exists in our universe.
+Hypothesis: Extraterrestrial life does not exist in our universe.
+
+q027
+Premise: I was looking for my glasses and couldn't find them anywhere.
+Hypothesis: I found my glasses on the kitchen table.
+
+q140
+Premise: I have to complete this report by 5 p.m.
+Hypothesis: It is 5 p.m.
+
+q137
+Premise: The cashier counted the money and then handed it back to the customer.
+Hypothesis: The customer gave the cashier the money.
+
+q080
+Premise: The painting is not very good.
+Hypothesis: The painting is bad.
+
+q040
+Premise: The company's profits have tripled since it began its expansion into new markets.
+Hypothesis: The company's expansion into new markets is the reason why its profits have tripled.
+
+q099
+Premise: We can use this definition to help us see when we are acting selfishly.
+Hypothesis: We can use this definition to help us see when we are not acting selfishly.
+
+q121
+Premise: The decrease in availability of jobs is due to the decrease in funding.
+Hypothesis: The decrease in funding is due to the decrease in availability of jobs.
+
+q176
+Premise: They are not the kind of people who would take advantage of a situation like this.
+Hypothesis: Taking advantage of a situation like this is not the right thing to do.
+
+q156
+Premise: The new law will come into effect on January 1st.
+Hypothesis: The old law will cease to be in effect on January 1st.
+
+q014
+Premise: The doctor told me that I had a rare disease.
+Hypothesis: I had a rare disease.
+
+q191
+Premise: The effects of the disease are not yet fully understood.
+Hypothesis: The disease is not yet fully understood.
+
+q022
+Premise: I am not trying to downplay the seriousness of the situation.
+Hypothesis: The situation is not serious.
+
+q034
+Premise: The data collected in the study showed that there was a correlation between sleep deprivation and poor grades.
+Hypothesis: The data collected in the study showed that there was a correlation between sleep deprivation and poor health.
+
+q200
+Premise: We should always be grateful for what we have.
+Hypothesis: Being grateful is always a good thing.
+
+q107
+Premise: The vote was close because many people were undecided.
+Hypothesis: The vote was close because many people abstained.
+
+q079
+Premise: The company is looking for a new CEO.
+Hypothesis: The company has not found a new CEO.
+
+q017
+Premise: The second question is whether the government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+Hypothesis: The government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+
+q036
+Premise: They were driving too fast, and they got pulled over.
+Hypothesis: They got pulled over because they were driving too fast.
+
+q060
+Premise: I'm not sure if I'm ready to make that commitment.
+Hypothesis: I'm ready to make that commitment.
+
+q182
+Premise: It is my belief that the earth is round.
+Hypothesis: I am certain that the earth is round.
+
+q134
+Premise: They arrived at the hotel at 3 PM.
+Hypothesis: They departed from the hotel at 3 PM.
+
+q170
+Premise: I'm not quite sure what I want to do with my life.
+Hypothesis: I need to figure out what I want to do with my life.
+
+q148
+Premise: The strategic plan should be flexible enough to accommodate changes in the company's goals.
+Hypothesis: A strategic plan should not be based on goals.
+
+q165
+Premise: Even the best athletes have to practice regularly to stay in shape.
+Hypothesis: The best athletes are always in shape.
+
+q151
+Premise: I'm trying to get a handle on this new software.
+Hypothesis: This new software is giving me a lot of trouble.
+
+q136
+Premise: All I want for Christmas is a new pair of shoes.
+Hypothesis: I don't need anything else for Christmas, just a new pair of shoes.
+
+q015
+Premise: I am failing English.
+Hypothesis: I will not pass English.
+
+q175
+Premise: I've been waiting for this day for years.
+Hypothesis: I've been dreading this day for years.
+
+q061
+Premise: A study by the American Academy of Pediatrics found that many parents are reluctant to have their children vaccinated.
+Hypothesis: Many parents are reluctant to have their children vaccinated.
+
+q171
+Premise: I can't help but wonder what would have happened if I had made different choices.
+Hypothesis: I wonder what will happen if I make different choices.
+
+q024
+Premise: It is important to remember that every patient is different.
+Hypothesis: This treatment plan may not work for every patient.
+
+q006
+Premise: It is not clear whether the city will be able to attract enough businesses to fill all the available space.
+Hypothesis: The city is trying to attract businesses to fill all the available space.
+
+q033
+Premise: The sun was setting behind the mountains.
+Hypothesis: The sun was rising behind the mountains.
+
+q117
+Premise: Social media has been shown to have a negative effect on self-esteem.
+Hypothesis: Self-esteem is related to social media use.
+
+q147
+Premise: It's hard to say.
+Hypothesis: It's hard to know.
+
+q195
+Premise: She didn't so much mind the noise as the fact that it was coming from his room.
+Hypothesis: She minded the noise.
+
+q197
+Premise: I am afraid that the meeting tomorrow will be canceled.
+Hypothesis: The meeting tomorrow will be canceled.
+
+q043
+Premise: The cashier counted out the woman's change.
+Hypothesis: The cashier gave the woman her change.
+
+q142
+Premise: One purpose of the article is to discuss the pros and cons of the death penalty.
+Hypothesis: The article discusses the pros and cons of the death penalty.
+
+q087
+Premise: The study found that the use of the word "sucks" in daily conversation had doubled since 1990.
+Hypothesis: The use of the word "sucks" is becoming more and more common.
+
+q066
+Premise: If you want to improve your health, you need to eat more vegetables.
+Hypothesis: You need to eat more vegetables.
+
+q188
+Premise: The theory that the decrease in demand for goods and services is the primary cause of the decrease in the employment rate has not been supported by the evidence.
+Hypothesis: The primary cause of the decrease in the employment rate has been the decrease in demand for goods and services.
+
+q055
+Premise: It is estimated that as many as 20% of the population may suffer from some form of color blindness.
+Hypothesis: Some form of color blindness may affect as many as 20% of the population.
+
+q123
+Premise: The boy had trouble hearing out of his left ear.
+Hypothesis: The boy had trouble hearing out of his right ear.
+
+q083
+Premise: It was important to her that she finish the project on time.
+Hypothesis: It was important to her that she finish the project on time and within budget.
+
+q114
+Premise: They will be working hard all day long.
+Hypothesis: They will be working hard all night long.
+
+q085
+Premise: They discovered that the plant had, for the first time, produced a new type of flower.
+Hypothesis: The plant had never produced a new type of flower.
+
+q104
+Premise: I'm not sure I can do this.
+Hypothesis: I can do this.
+
+q004
+Premise: The government needs to be more transparent in order to gain the public's trust.
+Hypothesis: The government is not transparent.

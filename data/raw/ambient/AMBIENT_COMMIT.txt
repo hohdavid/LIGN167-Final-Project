@@ -1,0 +1,3 @@
+source: https://github.com/alisawuffles/ambient.git
+commit: 1fcb43effda068f3047d46b6f9ff0e50e0ee1c1b
+license: CC BY 4.0 (Liu et al., 2023)

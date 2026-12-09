@@ -1,0 +1,16 @@
+Exports read: ['paste_results_2026-12-09.json']
+Saved prompts: 72 / 72
+  opus-5.5     valid 24/24
+  sonnet-5.5   valid 24/24
+  gemini       valid 24/24
+Model names recorded per slot (should be one per slot):
+  gemini       {'4 Hydrogen': 24}
+  opus-5.5     {'Opus 5.5': 24}
+  sonnet-5.5   {'Sonnet 5.5': 24}
+Dates: 2026-12-09 .. 2026-12-09
+Chat setup per slot (temporary-chat box as recorded; informational, not an error):
+  gemini       temporary box checked 24/24; setup: regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off
+  opus-5.5     temporary box checked 24/24; setup: temporary chat, memory off
+  sonnet-5.5   temporary box checked 24/24; setup: temporary chat, memory off
+Prompts assembled from >1 part: 0; prompts with probability-sum warnings: 0
+Logged failed attempts: 0 (across 0 prompts)

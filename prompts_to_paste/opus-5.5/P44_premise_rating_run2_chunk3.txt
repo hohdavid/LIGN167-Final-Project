@@ -1,0 +1,97 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. Rate how ambiguous each one is: does it have more than one sensible reading, and how strongly do those readings compete? Judge each sentence on its own, with no surrounding context, and rate every sentence independently of the others.
+
+Scale:
+1 = Only one sensible reading.
+2 = Between 1 and 3.
+3 = A second reading exists, but one clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings; hard to pick one.
+
+Worked examples:
+
+"The bakery on Elm Street closes at six on Sundays."
+-> 1. Only one sensible reading. Nothing to choose between.
+
+"Jake stopped by the bank on his way to work."
+-> 3. 'Bank' could mean a river bank, but on the way to work the money bank clearly dominates. A second reading exists; one clearly wins.
+
+"Old men and women were asked to board the bus first."
+-> 4. Does 'old' apply to the women too? One reading is somewhat more likely, but the other is a real competitor.
+
+"Flying planes can be dangerous."
+-> 5. Two equally natural readings; there is no way to pick one.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q144: He didn't see the big picture.
+q029: I heard that the cat was stuck in the tree.
+q001: I'm not sure if I understand.
+q121: The decrease in availability of jobs is due to the decrease in funding.
+q055: It is estimated that as many as 20% of the population may suffer from some form of color blindness.
+q007: The novel was turned into a movie that was a huge success.
+q186: I have one of the best jobs in the world.
+q092: The amendment made by this section shall take effect on the date of enactment of this Act.
+q060: I'm not sure if I'm ready to make that commitment.
+q119: The athlete was very dehydrated after the race.
+q105: The coffee spilled all over the pristine white tablecloth.
+q166: He would be a great president if he was more level-headed.
+q123: The boy had trouble hearing out of his left ear.
+q173: The recent increase in violence is a result of the economic recession.
+q028: I'm not very concerned about it.
+q012: The coffee was so hot that it burned his tongue.
+q192: The new hospital is close to the interstate, making it easy for patients to get there.
+q140: I have to complete this report by 5 p.m.
+q132: It's raining.
+q061: A study by the American Academy of Pediatrics found that many parents are reluctant to have their children vaccinated.
+q149: We cannot simply sit by and watch as the world around us crumbles.
+q089: In many ways, the American Revolution was a direct result of the Seven Years' War.
+q188: The theory that the decrease in demand for goods and services is the primary cause of the decrease in the employment rate has not been supported by the evidence.
+q197: I am afraid that the meeting tomorrow will be canceled.
+q108: I don't think that online learning can replace traditional learning.
+q171: I can't help but wonder what would have happened if I had made different choices.
+q176: They are not the kind of people who would take advantage of a situation like this.
+q202: I wanted to believe him, but I just couldn't.
+q025: The number of visitors to the website has increased.
+q041: The mere fact that the accused was not at the scene of the crime is not enough to prove innocence.
+q137: The cashier counted the money and then handed it back to the customer.
+q148: The strategic plan should be flexible enough to accommodate changes in the company's goals.
+q133: The analysis makes the assumption that there is no change in government policy.
+q122: The coffee beans are roasted and then ground up before being brewed.
+q068: I'm not going to the party because I don't know anyone there.
+q082: We should study the data and make a decision.
+q154: I looked down at my feet, then up at the sky.
+q167: It is not unusual for people to move to a new city for a job.
+q044: The animal was not injured in the accident.
+q128: The main goal is to find a cure for cancer.
+q101: A new study suggests that the decline in the number of family farms has led to a decline in the quality of life in rural communities.
+q045: They never suspected that their new babysitter was a murderer.
+q175: I've been waiting for this day for years.
+q178: In this village, there is a belief that if you leave a baby alone in the forest, the fairies will take it.
+q205: The report provides detailed evidence of the progress made in the last year.
+q179: It is a good idea to save money.
+q085: They discovered that the plant had, for the first time, produced a new type of flower.
+q070: We should all be careful not to judge people by their appearances.
+q210: We need to come together and end this violence.
+q157: I don't know why she's always late.
+q198: Of course not.
+q049: It is not clear that a one-size-fits-all approach is the best way to deal with the problem.
+q072: It is important to remember that you are not alone.
+q139: The night sky was so clear that it was as if you could reach up and touch the stars.
+q032: The union and the company have not been able to agree on a new contract.
+q063: He says that he is not interested in the money.
+q073: The school district has to adopt a balanced budget.
+q099: We can use this definition to help us see when we are acting selfishly.
+q078: The crowd turned to the man on the stage.
+q124: I don't think so.
+q196: The good news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+q066: If you want to improve your health, you need to eat more vegetables.
+q013: I'm afraid the cat was hit by a car.
+q136: All I want for Christmas is a new pair of shoes.
+q018: I am confident that we will be able to achieve our goal.
+q169: The first step to take if you want to improve your writing is to read more.
+q074: I wonder how he got the job.
+q076: It is not the case that I do not want to help.
+q150: I was so exhausted from my work that I didn't have the energy to go to the gym.
+q125: It is not surprising that many people find fault with the government.

@@ -1,0 +1,22 @@
+\begin{table}[t]
+\caption{Model vs. leave-one-out human mean, compared with raters.}
+\label{tab:human_ceiling}
+\begin{tabular}{lllrrrr}
+\toprule
+model & method & condition & model\_vs\_rest & rater\_vs\_rest & n\_raters & pct\_of\_ceiling \\
+\midrule
+opus-5.5 & rating & premise & 0.32 & 0.29 & 4 & 1.11 \\
+opus-5.5 & rating & paired & 0.20 & 0.29 & 4 & 0.70 \\
+opus-5.5 & entropy & premise & 0.32 & 0.29 & 4 & 1.11 \\
+opus-5.5 & entropy & paired & 0.03 & 0.29 & 4 & 0.12 \\
+sonnet-5.5 & rating & premise & 0.26 & 0.29 & 4 & 0.89 \\
+sonnet-5.5 & rating & paired & 0.21 & 0.29 & 4 & 0.73 \\
+sonnet-5.5 & entropy & premise & 0.18 & 0.29 & 4 & 0.62 \\
+sonnet-5.5 & entropy & paired & 0.05 & 0.29 & 4 & 0.17 \\
+gemini & rating & premise & 0.33 & 0.29 & 4 & 1.15 \\
+gemini & rating & paired & 0.22 & 0.29 & 4 & 0.78 \\
+gemini & entropy & premise & 0.30 & 0.29 & 4 & 1.04 \\
+gemini & entropy & paired & 0.08 & 0.29 & 4 & 0.27 \\
+\bottomrule
+\end{tabular}
+\end{table}
