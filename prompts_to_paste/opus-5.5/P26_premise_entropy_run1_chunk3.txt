@@ -1,0 +1,79 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. For each sentence, list the distinct plausible readings (interpretations) that an ordinary English speaker might take from it, judged on its own with no surrounding context. Give each reading the probability that a reader would understand the sentence that way; the probabilities for one sentence should sum to 1. If a sentence has only one sensible reading, list just that reading with p = 1. Count only readings that differ in meaning, not paraphrases. Give at most 5 readings per sentence and describe each in at most 15 words.
+
+Example: "Jake stopped by the bank on his way to work." ->
+{"id": "q000", "readings": [{"reading": "He visited a financial bank.", "p": 0.92}, {"reading": "He stopped at a river bank.", "p": 0.08}]}
+
+Answer format: [{"id": "q001", "readings": [{"reading": "...", "p": 0.7}, {"reading": "...", "p": 0.3}]}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q052: It is possible that he will get the job.
+q060: I'm not sure if I'm ready to make that commitment.
+q184: She didn't want to give up her dream of becoming a doctor.
+q041: The mere fact that the accused was not at the scene of the crime is not enough to prove innocence.
+q019: The data show that the average American worker is better off than he was 40 years ago.
+q072: It is important to remember that you are not alone.
+q174: The disease is passed on by the bite of an infected mosquito.
+q007: The novel was turned into a movie that was a huge success.
+q020: I was brought up to believe that lying is wrong.
+q107: The vote was close because many people were undecided.
+q034: The data collected in the study showed that there was a correlation between sleep deprivation and poor grades.
+q036: They were driving too fast, and they got pulled over.
+q169: The first step to take if you want to improve your writing is to read more.
+q129: In spite of the cold weather, the flowers are blooming.
+q055: It is estimated that as many as 20% of the population may suffer from some form of color blindness.
+q151: I'm trying to get a handle on this new software.
+q029: I heard that the cat was stuck in the tree.
+q185: I don't think that we can blame them for their decision.
+q170: I'm not quite sure what I want to do with my life.
+q023: I don't think we should have to pay for their mistakes.
+q066: If you want to improve your health, you need to eat more vegetables.
+q209: I have been going to the same barber for the past year.
+q139: The night sky was so clear that it was as if you could reach up and touch the stars.
+q086: It's hard to tell what the consequences will be.
+q014: The doctor told me that I had a rare disease.
+q065: The company's success is dependent on its ability to attract and retain top talent.
+q201: In the story, the protagonist tries to save the world from destruction.
+q206: We can't wait to see what will happen.
+q105: The coffee spilled all over the pristine white tablecloth.
+q115: The economy is in a recession, and the stock market is crashing.
+q181: In spite of their best efforts, the doctors were unable to save the patient.
+q018: I am confident that we will be able to achieve our goal.
+q089: In many ways, the American Revolution was a direct result of the Seven Years' War.
+q069: I wonder if the store is open.
+q134: They arrived at the hotel at 3 PM.
+q147: It's hard to say.
+q063: He says that he is not interested in the money.
+q022: I am not trying to downplay the seriousness of the situation.
+q059: It's not my problem.
+q062: After the accident, she was unable to remember what had happened.
+q100: The workers went on strike because they were not being paid enough.
+q075: The easiest way to solve the problem is to call a meeting.
+q001: I'm not sure if I understand.
+q027: I was looking for my glasses and couldn't find them anywhere.
+q011: The proposal is that we increase our investment in the company by 10%.
+q064: In this study, we sought to determine the extent to which people use social media.
+q143: The company's expansion plans are to open new stores in the US.
+q103: I was one of the best students in my class.
+q098: I have a lot of friends who are artists.
+q024: It is important to remember that every patient is different.
+q121: The decrease in availability of jobs is due to the decrease in funding.
+q122: The coffee beans are roasted and then ground up before being brewed.
+q049: It is not clear that a one-size-fits-all approach is the best way to deal with the problem.
+q183: The company's new product is projected to increase sales by 20%.
+q179: It is a good idea to save money.
+q106: We can be sure that the future will be better than the present.
+q164: It's not too late to change your mind.
+q167: It is not unusual for people to move to a new city for a job.
+q088: I'm going to have to ask you to leave.
+q171: I can't help but wonder what would have happened if I had made different choices.
+q128: The main goal is to find a cure for cancer.
+q021: It is difficult to believe that the author of such a masterpiece could have been only twenty-three years old when he wrote it.
+q077: I will be out of the office for the next two weeks on vacation.
+q009: I'm not saying that it's going to be easy, but it's going to be worth it.
+q117: Social media has been shown to have a negative effect on self-esteem.
+q180: All of the members of the team had to be replaced.
+q198: Of course not.
+q120: A study conducted by researchers at the University of Michigan found that people who consume a lot of fast food are more likely to be depressed.
+q133: The analysis makes the assumption that there is no change in government policy.
+q043: The cashier counted out the woman's change.

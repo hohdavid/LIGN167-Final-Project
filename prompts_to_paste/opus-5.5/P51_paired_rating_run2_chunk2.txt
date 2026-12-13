@@ -1,0 +1,311 @@
+This is a linguistics study on ambiguity in natural language inference. Below are 70 items, each a PREMISE and a HYPOTHESIS. For each item, rate how much the relationship between them (the hypothesis follows from the premise, is left open by it, or contradicts it) depends on how the premise is read: does the hypothesis follow under one reading of the premise but not under another? Judge each item on its own and independently of the others.
+
+Scale:
+1 = Under every sensible reading of the premise, the hypothesis relates to it the same way.
+2 = Between 1 and 3.
+3 = Under a second reading of the premise the relationship changes, but one reading clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings of the premise give different relationships; hard to pick one.
+
+Worked examples:
+
+Premise: "The bakery on Elm Street closes at six on Sundays."
+Hypothesis: "The bakery is open at 7 pm on Sundays."
+-> 1. Every reading of the premise contradicts the hypothesis.
+
+Premise: "Jake stopped by the bank on his way to work."
+Hypothesis: "Jake ran a financial errand before work."
+-> 3. Under the dominant (money bank) reading the hypothesis follows; under the rare river-bank reading it does not.
+
+Premise: "Old men and women were asked to board the bus first."
+Hypothesis: "Young women were asked to board the bus first."
+-> 4. If 'old' covers both, young women were not asked; if not, they were. Both readings are live.
+
+Premise: "Flying planes can be dangerous."
+Hypothesis: "Piloting aircraft can be risky."
+-> 5. Follows under the 'piloting' reading, not under the 'planes in the air' reading; the two are equally natural.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Items:
+
+q114
+Premise: They will be working hard all day long.
+Hypothesis: They will be working hard all night long.
+
+q068
+Premise: I'm not going to the party because I don't know anyone there.
+Hypothesis: I'm not going to the party because I'm not invited.
+
+q061
+Premise: A study by the American Academy of Pediatrics found that many parents are reluctant to have their children vaccinated.
+Hypothesis: Many parents are reluctant to have their children vaccinated.
+
+q027
+Premise: I was looking for my glasses and couldn't find them anywhere.
+Hypothesis: I found my glasses on the kitchen table.
+
+q158
+Premise: In spite of the evidence, the lawyer argued that his client was not guilty.
+Hypothesis: The lawyer's client was not guilty.
+
+q106
+Premise: We can be sure that the future will be better than the present.
+Hypothesis: The future will be better than the present.
+
+q046
+Premise: It is a popular belief that extraterrestrial life exists in our universe.
+Hypothesis: Extraterrestrial life does not exist in our universe.
+
+q140
+Premise: I have to complete this report by 5 p.m.
+Hypothesis: It is 5 p.m.
+
+q064
+Premise: In this study, we sought to determine the extent to which people use social media.
+Hypothesis: In this study, we sought to determine the extent to which people use traditional media.
+
+q013
+Premise: I'm afraid the cat was hit by a car.
+Hypothesis: The cat was not hit by a car.
+
+q146
+Premise: If a person has a right to life, then that person has a right to the basic necessities of life.
+Hypothesis: A person has a right to the basic necessities of life.
+
+q123
+Premise: The boy had trouble hearing out of his left ear.
+Hypothesis: The boy had trouble hearing out of his right ear.
+
+q045
+Premise: They never suspected that their new babysitter was a murderer.
+Hypothesis: The babysitter was not a murderer.
+
+q104
+Premise: I'm not sure I can do this.
+Hypothesis: I can do this.
+
+q062
+Premise: After the accident, she was unable to remember what had happened.
+Hypothesis: She could not remember the accident.
+
+q060
+Premise: I'm not sure if I'm ready to make that commitment.
+Hypothesis: I'm ready to make that commitment.
+
+q115
+Premise: The economy is in a recession, and the stock market is crashing.
+Hypothesis: The recession is causing the stock market to crash.
+
+q166
+Premise: He would be a great president if he was more level-headed.
+Hypothesis: He's not level-headed.
+
+q184
+Premise: She didn't want to give up her dream of becoming a doctor.
+Hypothesis: She gave up her dream of becoming a doctor.
+
+q023
+Premise: I don't think we should have to pay for their mistakes.
+Hypothesis: They should have to pay for their mistakes.
+
+q175
+Premise: I've been waiting for this day for years.
+Hypothesis: I've been dreading this day for years.
+
+q001
+Premise: I'm not sure if I understand.
+Hypothesis: I don't understand.
+
+q192
+Premise: The new hospital is close to the interstate, making it easy for patients to get there.
+Hypothesis: It is easy to get to the new hospital.
+
+q126
+Premise: In spite of the recession, many people are still going out to eat at restaurants.
+Hypothesis: Restaurants are still doing well in spite of the recession.
+
+q008
+Premise: I'm sorry, but I don't think I can help you.
+Hypothesis: I cannot help you.
+
+q002
+Premise: In the 1970s, the upper floors of the building were converted into apartments.
+Hypothesis: In the 1980s, the upper floors of the building were converted into apartments.
+
+q011
+Premise: The proposal is that we increase our investment in the company by 10%.
+Hypothesis: We should increase our investment in the company by 10%.
+
+q118
+Premise: I was not so much angry with her as I was disappointed.
+Hypothesis: I was angry with her.
+
+q107
+Premise: The vote was close because many people were undecided.
+Hypothesis: The vote was close because many people abstained.
+
+q034
+Premise: The data collected in the study showed that there was a correlation between sleep deprivation and poor grades.
+Hypothesis: The data collected in the study showed that there was a correlation between sleep deprivation and poor health.
+
+q110
+Premise: The company has been asked to provide more information about the new product.
+Hypothesis: The company has provided more information about the new product.
+
+q016
+Premise: It is getting more and more difficult to find a job that pays well and offers good working conditions.
+Hypothesis: It is getting more and more difficult to find a job that pays well and offers good benefits.
+
+q121
+Premise: The decrease in availability of jobs is due to the decrease in funding.
+Hypothesis: The decrease in funding is due to the decrease in availability of jobs.
+
+q144
+Premise: He didn't see the big picture.
+Hypothesis: He was missing the point.
+
+q056
+Premise: I can't believe that he ate an entire pizza by himself.
+Hypothesis: He ate an entire pizza by himself.
+
+q169
+Premise: The first step to take if you want to improve your writing is to read more.
+Hypothesis: You have to read more.
+
+q036
+Premise: They were driving too fast, and they got pulled over.
+Hypothesis: They got pulled over because they were driving too fast.
+
+q052
+Premise: It is possible that he will get the job.
+Hypothesis: He will probably get the job.
+
+q205
+Premise: The report provides detailed evidence of the progress made in the last year.
+Hypothesis: The report provides detailed evidence of the lack of progress made in the last year.
+
+q088
+Premise: I'm going to have to ask you to leave.
+Hypothesis: You're not allowed to be here.
+
+q073
+Premise: The school district has to adopt a balanced budget.
+Hypothesis: The school district has to adopt a budget that does not exceed its revenue.
+
+q171
+Premise: I can't help but wonder what would have happened if I had made different choices.
+Hypothesis: I wonder what will happen if I make different choices.
+
+q147
+Premise: It's hard to say.
+Hypothesis: It's hard to know.
+
+q182
+Premise: It is my belief that the earth is round.
+Hypothesis: I am certain that the earth is round.
+
+q085
+Premise: They discovered that the plant had, for the first time, produced a new type of flower.
+Hypothesis: The plant had never produced a new type of flower.
+
+q135
+Premise: If I had a lot of money, I would go on a vacation.
+Hypothesis: I am going on a vacation.
+
+q172
+Premise: The school board is considering a proposal to increase the length of the school day.
+Hypothesis: The school board is considering a proposal to increase the length of the school year.
+
+q015
+Premise: I am failing English.
+Hypothesis: I will not pass English.
+
+q150
+Premise: I was so exhausted from my work that I didn't have the energy to go to the gym.
+Hypothesis: I didn't go to the gym because I was lazy.
+
+q037
+Premise: They're not close to a solution.
+Hypothesis: They're far from a solution.
+
+q038
+Premise: I am happy to report that the company's financial situation has improved greatly.
+Hypothesis: The company's financial situation has improved greatly.
+
+q014
+Premise: The doctor told me that I had a rare disease.
+Hypothesis: I had a rare disease.
+
+q101
+Premise: A new study suggests that the decline in the number of family farms has led to a decline in the quality of life in rural communities.
+Hypothesis: The decline in the number of family farms has led to a decline in the quality of life in rural communities.
+
+q077
+Premise: I will be out of the office for the next two weeks on vacation.
+Hypothesis: I will be in the office tomorrow.
+
+q066
+Premise: If you want to improve your health, you need to eat more vegetables.
+Hypothesis: You need to eat more vegetables.
+
+q055
+Premise: It is estimated that as many as 20% of the population may suffer from some form of color blindness.
+Hypothesis: Some form of color blindness may affect as many as 20% of the population.
+
+q053
+Premise: It was not until the 17th century that the city began to grow rapidly.
+Hypothesis: The city was founded in the 17th century.
+
+q162
+Premise: At first glance, it may appear that the two paintings are similar.
+Hypothesis: The two paintings are not similar.
+
+q090
+Premise: John was not at home, and so I couldn't give him the message.
+Hypothesis: If John had been at home, I could have given him the message.
+
+q165
+Premise: Even the best athletes have to practice regularly to stay in shape.
+Hypothesis: The best athletes are always in shape.
+
+q137
+Premise: The cashier counted the money and then handed it back to the customer.
+Hypothesis: The customer gave the cashier the money.
+
+q136
+Premise: All I want for Christmas is a new pair of shoes.
+Hypothesis: I don't need anything else for Christmas, just a new pair of shoes.
+
+q080
+Premise: The painting is not very good.
+Hypothesis: The painting is bad.
+
+q194
+Premise: The use of the machines is not necessarily restricted to authorized personnel.
+Hypothesis: The use of the machines is restricted to authorized personnel.
+
+q089
+Premise: In many ways, the American Revolution was a direct result of the Seven Years' War.
+Hypothesis: The Seven Years' War was not the only reason for the American Revolution.
+
+q199
+Premise: I was looking for my phone and then I realized it was in my hand.
+Hypothesis: I was looking for my keys and then I realized they were in my hand.
+
+q059
+Premise: It's not my problem.
+Hypothesis: It's not my concern.
+
+q122
+Premise: The coffee beans are roasted and then ground up before being brewed.
+Hypothesis: Roasting the beans is the first step.
+
+q030
+Premise: My car has been making a strange noise for the past few days.
+Hypothesis: My car has been making a strange noise for the past few weeks.
+
+q163
+Premise: I always feel more comfortable when I am at home.
+Hypothesis: I never feel more comfortable than when I am at home.

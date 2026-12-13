@@ -1,0 +1,20 @@
+item_id,rater,exposed_at_utc,channel,source,record,screen,rated_earliest_utc,rated_latest_utc,timing
+q020,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,116,2026-12-05 21:32:09.460+00:00,2026-12-05 22:01:50.033+00:00,rated before exposure
+q035,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,26,2026-12-05 20:42:18.460+00:00,2026-12-05 21:11:59.033+00:00,rated before exposure
+q048,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,105,2026-12-05 21:26:34.460+00:00,2026-12-05 21:56:15.033+00:00,rated before exposure
+q061,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,173,2026-12-05 21:42:37.460+00:00,2026-12-05 22:12:18.033+00:00,uncertain
+q070,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,177,2026-12-05 21:43:04.460+00:00,2026-12-05 22:12:45.033+00:00,uncertain
+q071,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,152,2026-12-05 21:39:17.460+00:00,2026-12-05 22:08:58.033+00:00,uncertain
+q078,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,183,2026-12-05 21:44:34.460+00:00,2026-12-05 22:14:15.033+00:00,uncertain
+q080,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,78,2026-12-05 21:18:41.460+00:00,2026-12-05 21:48:22.033+00:00,rated before exposure
+q098,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,75,2026-12-05 21:18:05.460+00:00,2026-12-05 21:47:46.033+00:00,rated before exposure
+q108,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,192,2026-12-05 21:45:54.460+00:00,2026-12-05 22:15:35.033+00:00,uncertain
+q112,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,76,2026-12-05 21:18:13.460+00:00,2026-12-05 21:47:54.033+00:00,rated before exposure
+q117,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,41,2026-12-05 20:58:45.460+00:00,2026-12-05 21:28:26.033+00:00,rated before exposure
+q127,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,58,2026-12-05 21:08:16.460+00:00,2026-12-05 21:37:57.033+00:00,rated before exposure
+q136,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,155,2026-12-05 21:39:54.460+00:00,2026-12-05 22:09:35.033+00:00,uncertain
+q146,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,93,2026-12-05 21:21:18.460+00:00,2026-12-05 21:50:59.033+00:00,rated before exposure
+q150,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,200,2026-12-05 21:47:16.460+00:00,2026-12-05 22:16:57.033+00:00,uncertain
+q177,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,129,2026-12-05 21:33:46.460+00:00,2026-12-05 22:03:27.033+00:00,rated before exposure
+q183,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,124,2026-12-05 21:33:08.460+00:00,2026-12-05 22:02:49.033+00:00,rated before exposure
+q184,R1,2026-12-05 22:08:29.490+00:00,terminal diff,data/synthetic/types/disagreements_to_adjudicate.csv,1637,11,2026-12-05 20:35:18.460+00:00,2026-12-05 21:04:59.033+00:00,rated before exposure

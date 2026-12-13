@@ -1,0 +1,97 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. Rate how ambiguous each one is: does it have more than one sensible reading, and how strongly do those readings compete? Judge each sentence on its own, with no surrounding context, and rate every sentence independently of the others.
+
+Scale:
+1 = Only one sensible reading.
+2 = Between 1 and 3.
+3 = A second reading exists, but one clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings; hard to pick one.
+
+Worked examples:
+
+"The bakery on Elm Street closes at six on Sundays."
+-> 1. Only one sensible reading. Nothing to choose between.
+
+"Jake stopped by the bank on his way to work."
+-> 3. 'Bank' could mean a river bank, but on the way to work the money bank clearly dominates. A second reading exists; one clearly wins.
+
+"Old men and women were asked to board the bus first."
+-> 4. Does 'old' apply to the women too? One reading is somewhat more likely, but the other is a real competitor.
+
+"Flying planes can be dangerous."
+-> 5. Two equally natural readings; there is no way to pick one.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q145: A recent study found that people who regularly eat fish are less likely to develop Alzheimer's disease.
+q094: I will write a book.
+q195: She didn't so much mind the noise as the fact that it was coming from his room.
+q021: It is difficult to believe that the author of such a masterpiece could have been only twenty-three years old when he wrote it.
+q100: The workers went on strike because they were not being paid enough.
+q002: In the 1970s, the upper floors of the building were converted into apartments.
+q057: The aim of the study was to improve the understanding of the factors that influence students' decisions to study abroad.
+q200: We should always be grateful for what we have.
+q039: Because of the drought, the city's water supply will run out in two months.
+q164: It's not too late to change your mind.
+q014: The doctor told me that I had a rare disease.
+q158: In spite of the evidence, the lawyer argued that his client was not guilty.
+q006: It is not clear whether the city will be able to attract enough businesses to fill all the available space.
+q155: In the absence of the relevant facts, it is impossible to say whether or not the man is dead.
+q086: It's hard to tell what the consequences will be.
+q177: In a recent study, it was shown that people who eat breakfast are less likely to be obese.
+q096: I don't think that the restaurant is very clean.
+q064: In this study, we sought to determine the extent to which people use social media.
+q147: It's hard to say.
+q023: I don't think we should have to pay for their mistakes.
+q209: I have been going to the same barber for the past year.
+q042: The schoolteacher is a very important figure in a child's life.
+q090: John was not at home, and so I couldn't give him the message.
+q054: In a recent study, a team of economists from the University of Chicago and the University of Pennsylvania estimated that a change in interest rates of 0.5 percent would have a large effect on consumer spending.
+q117: Social media has been shown to have a negative effect on self-esteem.
+q071: My teacher is grading my paper, and I'm anxious about what she'll say.
+q160: I can't believe I won the lottery!
+q036: They were driving too fast, and they got pulled over.
+q187: He was relieved.
+q093: It was as if the darkness was a physical thing, like a thick fog.
+q131: The fact that he was able to do it without any training is a testament to his natural ability.
+q170: I'm not quite sure what I want to do with my life.
+q115: The economy is in a recession, and the stock market is crashing.
+q038: I am happy to report that the company's financial situation has improved greatly.
+q134: They arrived at the hotel at 3 PM.
+q050: The research shows that happy people are more likely to be successful.
+q207: They were close to finding a cure for the disease.
+q003: The restaurant was very noisy, and the service was terrible.
+q191: The effects of the disease are not yet fully understood.
+q091: He didn't mean to hurt her feelings.
+q008: I'm sorry, but I don't think I can help you.
+q163: I always feel more comfortable when I am at home.
+q203: In general relativity, a black hole is a region of spacetime from which nothing, not even light, can escape.
+q208: I'm getting a little sick of your complaints.
+q183: The company's new product is projected to increase sales by 20%.
+q189: The poet often uses vivid imagery to create strong feelings in the reader.
+q107: The vote was close because many people were undecided.
+q152: The cashier counted the money and then handed it back to me.
+q016: It is getting more and more difficult to find a job that pays well and offers good working conditions.
+q067: We will be able to increase our production by 10 percent if we can get the additional machinery.
+q081: The poet had been living in the city for two years, but it was as if he had never left his hometown.
+q024: It is important to remember that every patient is different.
+q114: They will be working hard all day long.
+q098: I have a lot of friends who are artists.
+q126: In spite of the recession, many people are still going out to eat at restaurants.
+q083: It was important to her that she finish the project on time.
+q103: I was one of the best students in my class.
+q069: I wonder if the store is open.
+q005: It is clear that our current education system is not preparing students for the real world.
+q159: I'm like a fish out of water.
+q046: It is a popular belief that extraterrestrial life exists in our universe.
+q162: At first glance, it may appear that the two paintings are similar.
+q201: In the story, the protagonist tries to save the world from destruction.
+q194: The use of the machines is not necessarily restricted to authorized personnel.
+q053: It was not until the 17th century that the city began to grow rapidly.
+q141: They will also be asked to decide whether the verdict should be set aside.
+q130: This isn't just a simple task.
+q077: I will be out of the office for the next two weeks on vacation.
+q079: The company is looking for a new CEO.
+q185: I don't think that we can blame them for their decision.

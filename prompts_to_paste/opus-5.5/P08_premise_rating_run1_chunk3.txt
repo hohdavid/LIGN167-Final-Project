@@ -1,0 +1,97 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. Rate how ambiguous each one is: does it have more than one sensible reading, and how strongly do those readings compete? Judge each sentence on its own, with no surrounding context, and rate every sentence independently of the others.
+
+Scale:
+1 = Only one sensible reading.
+2 = Between 1 and 3.
+3 = A second reading exists, but one clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings; hard to pick one.
+
+Worked examples:
+
+"The bakery on Elm Street closes at six on Sundays."
+-> 1. Only one sensible reading. Nothing to choose between.
+
+"Jake stopped by the bank on his way to work."
+-> 3. 'Bank' could mean a river bank, but on the way to work the money bank clearly dominates. A second reading exists; one clearly wins.
+
+"Old men and women were asked to board the bus first."
+-> 4. Does 'old' apply to the women too? One reading is somewhat more likely, but the other is a real competitor.
+
+"Flying planes can be dangerous."
+-> 5. Two equally natural readings; there is no way to pick one.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q176: They are not the kind of people who would take advantage of a situation like this.
+q016: It is getting more and more difficult to find a job that pays well and offers good working conditions.
+q026: The council has not provided any evidence that the building is unsafe.
+q122: The coffee beans are roasted and then ground up before being brewed.
+q003: The restaurant was very noisy, and the service was terrible.
+q064: In this study, we sought to determine the extent to which people use social media.
+q046: It is a popular belief that extraterrestrial life exists in our universe.
+q028: I'm not very concerned about it.
+q090: John was not at home, and so I couldn't give him the message.
+q198: Of course not.
+q034: The data collected in the study showed that there was a correlation between sleep deprivation and poor grades.
+q207: They were close to finding a cure for the disease.
+q166: He would be a great president if he was more level-headed.
+q171: I can't help but wonder what would have happened if I had made different choices.
+q208: I'm getting a little sick of your complaints.
+q021: It is difficult to believe that the author of such a masterpiece could have been only twenty-three years old when he wrote it.
+q140: I have to complete this report by 5 p.m.
+q072: It is important to remember that you are not alone.
+q103: I was one of the best students in my class.
+q206: We can't wait to see what will happen.
+q165: Even the best athletes have to practice regularly to stay in shape.
+q031: The company has been in trouble for some time, and its stock prices have been falling steadily.
+q109: The novel was well-received by critics.
+q149: We cannot simply sit by and watch as the world around us crumbles.
+q154: I looked down at my feet, then up at the sky.
+q006: It is not clear whether the city will be able to attract enough businesses to fill all the available space.
+q170: I'm not quite sure what I want to do with my life.
+q015: I am failing English.
+q065: The company's success is dependent on its ability to attract and retain top talent.
+q091: He didn't mean to hurt her feelings.
+q029: I heard that the cat was stuck in the tree.
+q060: I'm not sure if I'm ready to make that commitment.
+q073: The school district has to adopt a balanced budget.
+q158: In spite of the evidence, the lawyer argued that his client was not guilty.
+q117: Social media has been shown to have a negative effect on self-esteem.
+q118: I was not so much angry with her as I was disappointed.
+q114: They will be working hard all day long.
+q179: It is a good idea to save money.
+q063: He says that he is not interested in the money.
+q007: The novel was turned into a movie that was a huge success.
+q085: They discovered that the plant had, for the first time, produced a new type of flower.
+q056: I can't believe that he ate an entire pizza by himself.
+q062: After the accident, she was unable to remember what had happened.
+q081: The poet had been living in the city for two years, but it was as if he had never left his hometown.
+q150: I was so exhausted from my work that I didn't have the energy to go to the gym.
+q022: I am not trying to downplay the seriousness of the situation.
+q080: The painting is not very good.
+q061: A study by the American Academy of Pediatrics found that many parents are reluctant to have their children vaccinated.
+q137: The cashier counted the money and then handed it back to the customer.
+q024: It is important to remember that every patient is different.
+q152: The cashier counted the money and then handed it back to me.
+q087: The study found that the use of the word "sucks" in daily conversation had doubled since 1990.
+q098: I have a lot of friends who are artists.
+q146: If a person has a right to life, then that person has a right to the basic necessities of life.
+q054: In a recent study, a team of economists from the University of Chicago and the University of Pennsylvania estimated that a change in interest rates of 0.5 percent would have a large effect on consumer spending.
+q025: The number of visitors to the website has increased.
+q143: The company's expansion plans are to open new stores in the US.
+q115: The economy is in a recession, and the stock market is crashing.
+q070: We should all be careful not to judge people by their appearances.
+q121: The decrease in availability of jobs is due to the decrease in funding.
+q204: In most cases, the disease is not deadly.
+q159: I'm like a fish out of water.
+q200: We should always be grateful for what we have.
+q096: I don't think that the restaurant is very clean.
+q008: I'm sorry, but I don't think I can help you.
+q017: The second question is whether the government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+q067: We will be able to increase our production by 10 percent if we can get the additional machinery.
+q181: In spite of their best efforts, the doctors were unable to save the patient.
+q134: They arrived at the hotel at 3 PM.
+q013: I'm afraid the cat was hit by a car.

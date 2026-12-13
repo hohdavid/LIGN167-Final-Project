@@ -1,0 +1,311 @@
+This is a linguistics study on ambiguity in natural language inference. Below are 70 items, each a PREMISE and a HYPOTHESIS. For each item, rate how much the relationship between them (the hypothesis follows from the premise, is left open by it, or contradicts it) depends on how the premise is read: does the hypothesis follow under one reading of the premise but not under another? Judge each item on its own and independently of the others.
+
+Scale:
+1 = Under every sensible reading of the premise, the hypothesis relates to it the same way.
+2 = Between 1 and 3.
+3 = Under a second reading of the premise the relationship changes, but one reading clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings of the premise give different relationships; hard to pick one.
+
+Worked examples:
+
+Premise: "The bakery on Elm Street closes at six on Sundays."
+Hypothesis: "The bakery is open at 7 pm on Sundays."
+-> 1. Every reading of the premise contradicts the hypothesis.
+
+Premise: "Jake stopped by the bank on his way to work."
+Hypothesis: "Jake ran a financial errand before work."
+-> 3. Under the dominant (money bank) reading the hypothesis follows; under the rare river-bank reading it does not.
+
+Premise: "Old men and women were asked to board the bus first."
+Hypothesis: "Young women were asked to board the bus first."
+-> 4. If 'old' covers both, young women were not asked; if not, they were. Both readings are live.
+
+Premise: "Flying planes can be dangerous."
+Hypothesis: "Piloting aircraft can be risky."
+-> 5. Follows under the 'piloting' reading, not under the 'planes in the air' reading; the two are equally natural.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Items:
+
+q043
+Premise: The cashier counted out the woman's change.
+Hypothesis: The cashier gave the woman her change.
+
+q114
+Premise: They will be working hard all day long.
+Hypothesis: They will be working hard all night long.
+
+q102
+Premise: I'm not sure I'm ready to make that kind of commitment.
+Hypothesis: I'm not ready to make that kind of commitment.
+
+q048
+Premise: In some cases, the company's treasurer may be authorized to borrow funds on behalf of the company.
+Hypothesis: The treasurer is not authorized to borrow funds.
+
+q051
+Premise: All things being equal, she would have chosen the job in New York.
+Hypothesis: She chose the job in New York.
+
+q207
+Premise: They were close to finding a cure for the disease.
+Hypothesis: The disease was incurable.
+
+q192
+Premise: The new hospital is close to the interstate, making it easy for patients to get there.
+Hypothesis: It is easy to get to the new hospital.
+
+q196
+Premise: The good news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+Hypothesis: The bad news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+
+q079
+Premise: The company is looking for a new CEO.
+Hypothesis: The company has not found a new CEO.
+
+q069
+Premise: I wonder if the store is open.
+Hypothesis: I wonder if the store is closed.
+
+q098
+Premise: I have a lot of friends who are artists.
+Hypothesis: Every single one of my friends is an artist.
+
+q020
+Premise: I was brought up to believe that lying is wrong.
+Hypothesis: Lying is wrong.
+
+q067
+Premise: We will be able to increase our production by 10 percent if we can get the additional machinery.
+Hypothesis: We will not be able to increase our production by 10 percent if we can't get the additional machinery.
+
+q164
+Premise: It's not too late to change your mind.
+Hypothesis: You shouldn't change your mind.
+
+q059
+Premise: It's not my problem.
+Hypothesis: It's not my concern.
+
+q009
+Premise: I'm not saying that it's going to be easy, but it's going to be worth it.
+Hypothesis: It's going to be easy.
+
+q014
+Premise: The doctor told me that I had a rare disease.
+Hypothesis: I had a rare disease.
+
+q145
+Premise: A recent study found that people who regularly eat fish are less likely to develop Alzheimer's disease.
+Hypothesis: People who eat fish are less likely to develop Alzheimer's.
+
+q036
+Premise: They were driving too fast, and they got pulled over.
+Hypothesis: They got pulled over because they were driving too fast.
+
+q083
+Premise: It was important to her that she finish the project on time.
+Hypothesis: It was important to her that she finish the project on time and within budget.
+
+q177
+Premise: In a recent study, it was shown that people who eat breakfast are less likely to be obese.
+Hypothesis: People who eat breakfast are less likely to be obese.
+
+q101
+Premise: A new study suggests that the decline in the number of family farms has led to a decline in the quality of life in rural communities.
+Hypothesis: The decline in the number of family farms has led to a decline in the quality of life in rural communities.
+
+q184
+Premise: She didn't want to give up her dream of becoming a doctor.
+Hypothesis: She gave up her dream of becoming a doctor.
+
+q013
+Premise: I'm afraid the cat was hit by a car.
+Hypothesis: The cat was not hit by a car.
+
+q044
+Premise: The animal was not injured in the accident.
+Hypothesis: The animal was not in the accident.
+
+q165
+Premise: Even the best athletes have to practice regularly to stay in shape.
+Hypothesis: The best athletes are always in shape.
+
+q061
+Premise: A study by the American Academy of Pediatrics found that many parents are reluctant to have their children vaccinated.
+Hypothesis: Many parents are reluctant to have their children vaccinated.
+
+q141
+Premise: They will also be asked to decide whether the verdict should be set aside.
+Hypothesis: They will also be asked to decide whether the verdict is valid.
+
+q195
+Premise: She didn't so much mind the noise as the fact that it was coming from his room.
+Hypothesis: She minded the noise.
+
+q080
+Premise: The painting is not very good.
+Hypothesis: The painting is bad.
+
+q046
+Premise: It is a popular belief that extraterrestrial life exists in our universe.
+Hypothesis: Extraterrestrial life does not exist in our universe.
+
+q179
+Premise: It is a good idea to save money.
+Hypothesis: It is a good idea to have an emergency fund.
+
+q132
+Premise: It's raining.
+Hypothesis: The ground is wet.
+
+q203
+Premise: In general relativity, a black hole is a region of spacetime from which nothing, not even light, can escape.
+Hypothesis: In quantum mechanics, a black hole is a region of spacetime from which nothing, not even light, can escape.
+
+q188
+Premise: The theory that the decrease in demand for goods and services is the primary cause of the decrease in the employment rate has not been supported by the evidence.
+Hypothesis: The primary cause of the decrease in the employment rate has been the decrease in demand for goods and services.
+
+q041
+Premise: The mere fact that the accused was not at the scene of the crime is not enough to prove innocence.
+Hypothesis: The accused was not at the scene of the crime.
+
+q146
+Premise: If a person has a right to life, then that person has a right to the basic necessities of life.
+Hypothesis: A person has a right to the basic necessities of life.
+
+q086
+Premise: It's hard to tell what the consequences will be.
+Hypothesis: I don't know what the consequences will be.
+
+q039
+Premise: Because of the drought, the city's water supply will run out in two months.
+Hypothesis: The city's water supply will not last two months.
+
+q073
+Premise: The school district has to adopt a balanced budget.
+Hypothesis: The school district has to adopt a budget that does not exceed its revenue.
+
+q002
+Premise: In the 1970s, the upper floors of the building were converted into apartments.
+Hypothesis: In the 1980s, the upper floors of the building were converted into apartments.
+
+q155
+Premise: In the absence of the relevant facts, it is impossible to say whether or not the man is dead.
+Hypothesis: It is possible to say whether or not the man is alive.
+
+q070
+Premise: We should all be careful not to judge people by their appearances.
+Hypothesis: People are often judged by their appearances.
+
+q003
+Premise: The restaurant was very noisy, and the service was terrible.
+Hypothesis: The restaurant was terrible because the noise was so loud.
+
+q062
+Premise: After the accident, she was unable to remember what had happened.
+Hypothesis: She could not remember the accident.
+
+q053
+Premise: It was not until the 17th century that the city began to grow rapidly.
+Hypothesis: The city was founded in the 17th century.
+
+q117
+Premise: Social media has been shown to have a negative effect on self-esteem.
+Hypothesis: Self-esteem is related to social media use.
+
+q156
+Premise: The new law will come into effect on January 1st.
+Hypothesis: The old law will cease to be in effect on January 1st.
+
+q034
+Premise: The data collected in the study showed that there was a correlation between sleep deprivation and poor grades.
+Hypothesis: The data collected in the study showed that there was a correlation between sleep deprivation and poor health.
+
+q029
+Premise: I heard that the cat was stuck in the tree.
+Hypothesis: The cat was not stuck in the tree.
+
+q015
+Premise: I am failing English.
+Hypothesis: I will not pass English.
+
+q176
+Premise: They are not the kind of people who would take advantage of a situation like this.
+Hypothesis: Taking advantage of a situation like this is not the right thing to do.
+
+q108
+Premise: I don't think that online learning can replace traditional learning.
+Hypothesis: Online learning is a type of traditional learning.
+
+q113
+Premise: In many cases, an actor's career is likely to be determined by the role that he or she is best known for.
+Hypothesis: The role an actor is best known for will often determine his or her career.
+
+q087
+Premise: The study found that the use of the word "sucks" in daily conversation had doubled since 1990.
+Hypothesis: The use of the word "sucks" is becoming more and more common.
+
+q208
+Premise: I'm getting a little sick of your complaints.
+Hypothesis: You have been complaining a lot lately.
+
+q186
+Premise: I have one of the best jobs in the world.
+Hypothesis: I have the best job in the world.
+
+q190
+Premise: The purpose of this study is to investigate the relationship between parent-child attachment and empathy.
+Hypothesis: Parent-child attachment is related to empathy.
+
+q122
+Premise: The coffee beans are roasted and then ground up before being brewed.
+Hypothesis: Roasting the beans is the first step.
+
+q124
+Premise: I don't think so.
+Hypothesis: I don't think that's a good idea.
+
+q006
+Premise: It is not clear whether the city will be able to attract enough businesses to fill all the available space.
+Hypothesis: The city is trying to attract businesses to fill all the available space.
+
+q148
+Premise: The strategic plan should be flexible enough to accommodate changes in the company's goals.
+Hypothesis: A strategic plan should not be based on goals.
+
+q187
+Premise: He was relieved.
+Hypothesis: He was no longer worried.
+
+q091
+Premise: He didn't mean to hurt her feelings.
+Hypothesis: He hurt her feelings.
+
+q052
+Premise: It is possible that he will get the job.
+Hypothesis: He will probably get the job.
+
+q084
+Premise: I find it difficult to believe that he was able to get the job done by himself.
+Hypothesis: He was able to get the job done by himself.
+
+q139
+Premise: The night sky was so clear that it was as if you could reach up and touch the stars.
+Hypothesis: You could reach up and touch the stars.
+
+q071
+Premise: My teacher is grading my paper, and I'm anxious about what she'll say.
+Hypothesis: I'm anxious about what my teacher will say when she grades my paper.
+
+q008
+Premise: I'm sorry, but I don't think I can help you.
+Hypothesis: I cannot help you.
+
+q005
+Premise: It is clear that our current education system is not preparing students for the real world.
+Hypothesis: Students should be prepared for the real world by our current education system.

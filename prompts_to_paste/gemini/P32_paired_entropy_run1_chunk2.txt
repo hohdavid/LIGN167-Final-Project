@@ -1,0 +1,289 @@
+This is a linguistics study on ambiguity in natural language inference. Below are 70 items, each a PREMISE and a HYPOTHESIS. For each item, list the distinct plausible readings of the PREMISE that an ordinary English speaker might take from it. Give each reading (a) the probability that a reader would understand the premise that way (the probabilities for one item should sum to 1), and (b) the relationship of the hypothesis to the premise under that reading: "entailment" (the hypothesis follows), "neutral" (left open) or "contradiction". If the premise has only one sensible reading, list just that reading with p = 1. Count only readings that differ in meaning. Give at most 5 readings per item and describe each in at most 15 words.
+
+Example: Premise: "Jake stopped by the bank on his way to work." Hypothesis: "Jake ran a financial errand before work." ->
+{"id": "q000", "readings": [{"reading": "He visited a financial bank.", "p": 0.92, "label": "entailment"}, {"reading": "He stopped at a river bank.", "p": 0.08, "label": "contradiction"}]}
+
+Answer format: [{"id": "q001", "readings": [{"reading": "...", "p": 0.7, "label": "entailment"}, {"reading": "...", "p": 0.3, "label": "neutral"}]}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Items:
+
+q149
+Premise: We cannot simply sit by and watch as the world around us crumbles.
+Hypothesis: We must take action to prevent the world from crumbling.
+
+q209
+Premise: I have been going to the same barber for the past year.
+Hypothesis: I have been going to the same barber for the past two years.
+
+q044
+Premise: The animal was not injured in the accident.
+Hypothesis: The animal was not in the accident.
+
+q028
+Premise: I'm not very concerned about it.
+Hypothesis: I'm not concerned about it.
+
+q076
+Premise: It is not the case that I do not want to help.
+Hypothesis: I do not want to help.
+
+q003
+Premise: The restaurant was very noisy, and the service was terrible.
+Hypothesis: The restaurant was terrible because the noise was so loud.
+
+q120
+Premise: A study conducted by researchers at the University of Michigan found that people who consume a lot of fast food are more likely to be depressed.
+Hypothesis: People who consume a lot of fast food are more likely to be depressed.
+
+q126
+Premise: In spite of the recession, many people are still going out to eat at restaurants.
+Hypothesis: Restaurants are still doing well in spite of the recession.
+
+q019
+Premise: The data show that the average American worker is better off than he was 40 years ago.
+Hypothesis: The average American worker is better off than he was 40 years ago.
+
+q067
+Premise: We will be able to increase our production by 10 percent if we can get the additional machinery.
+Hypothesis: We will not be able to increase our production by 10 percent if we can't get the additional machinery.
+
+q109
+Premise: The novel was well-received by critics.
+Hypothesis: The novel was a bestseller.
+
+q116
+Premise: The rich are getting richer and the poor are getting poorer.
+Hypothesis: The middle class is getting smaller and the poor are getting poorer.
+
+q001
+Premise: I'm not sure if I understand.
+Hypothesis: I don't understand.
+
+q208
+Premise: I'm getting a little sick of your complaints.
+Hypothesis: You have been complaining a lot lately.
+
+q007
+Premise: The novel was turned into a movie that was a huge success.
+Hypothesis: The novel was a huge success.
+
+q052
+Premise: It is possible that he will get the job.
+Hypothesis: He will probably get the job.
+
+q097
+Premise: The novel has been praised for its insights into the human condition.
+Hypothesis: The novel has been criticized for its lack of insight into the human condition.
+
+q095
+Premise: I think that the new software is not very user-friendly.
+Hypothesis: I think that the new software is user-friendly.
+
+q050
+Premise: The research shows that happy people are more likely to be successful.
+Hypothesis: Unhappy people are more likely to be successful.
+
+q180
+Premise: All of the members of the team had to be replaced.
+Hypothesis: None of the members of the team were replaced.
+
+q106
+Premise: We can be sure that the future will be better than the present.
+Hypothesis: The future will be better than the present.
+
+q204
+Premise: In most cases, the disease is not deadly.
+Hypothesis: The disease is deadly.
+
+q141
+Premise: They will also be asked to decide whether the verdict should be set aside.
+Hypothesis: They will also be asked to decide whether the verdict is valid.
+
+q093
+Premise: It was as if the darkness was a physical thing, like a thick fog.
+Hypothesis: The darkness was like a fog.
+
+q023
+Premise: I don't think we should have to pay for their mistakes.
+Hypothesis: They should have to pay for their mistakes.
+
+q094
+Premise: I will write a book.
+Hypothesis: I wrote a book.
+
+q020
+Premise: I was brought up to believe that lying is wrong.
+Hypothesis: Lying is wrong.
+
+q016
+Premise: It is getting more and more difficult to find a job that pays well and offers good working conditions.
+Hypothesis: It is getting more and more difficult to find a job that pays well and offers good benefits.
+
+q174
+Premise: The disease is passed on by the bite of an infected mosquito.
+Hypothesis: The disease is not passed on by contact with an infected person.
+
+q009
+Premise: I'm not saying that it's going to be easy, but it's going to be worth it.
+Hypothesis: It's going to be easy.
+
+q049
+Premise: It is not clear that a one-size-fits-all approach is the best way to deal with the problem.
+Hypothesis: A one-size-fits-all approach is the best way to deal with the problem.
+
+q065
+Premise: The company's success is dependent on its ability to attract and retain top talent.
+Hypothesis: The company's ability to attract and retain top talent is the result of its success.
+
+q158
+Premise: In spite of the evidence, the lawyer argued that his client was not guilty.
+Hypothesis: The lawyer's client was not guilty.
+
+q159
+Premise: I'm like a fish out of water.
+Hypothesis: I'm not used to this.
+
+q035
+Premise: I'm not at all sure that I want to go.
+Hypothesis: I'm certain that I don't want to go.
+
+q102
+Premise: I'm not sure I'm ready to make that kind of commitment.
+Hypothesis: I'm not ready to make that kind of commitment.
+
+q186
+Premise: I have one of the best jobs in the world.
+Hypothesis: I have the best job in the world.
+
+q146
+Premise: If a person has a right to life, then that person has a right to the basic necessities of life.
+Hypothesis: A person has a right to the basic necessities of life.
+
+q190
+Premise: The purpose of this study is to investigate the relationship between parent-child attachment and empathy.
+Hypothesis: Parent-child attachment is related to empathy.
+
+q181
+Premise: In spite of their best efforts, the doctors were unable to save the patient.
+Hypothesis: The patient died.
+
+q038
+Premise: I am happy to report that the company's financial situation has improved greatly.
+Hypothesis: The company's financial situation has improved greatly.
+
+q185
+Premise: I don't think that we can blame them for their decision.
+Hypothesis: Their decision was not wrong.
+
+q131
+Premise: The fact that he was able to do it without any training is a testament to his natural ability.
+Hypothesis: The fact that he was able to do it without any training is a testament to his determination.
+
+q041
+Premise: The mere fact that the accused was not at the scene of the crime is not enough to prove innocence.
+Hypothesis: The accused was not at the scene of the crime.
+
+q202
+Premise: I wanted to believe him, but I just couldn't.
+Hypothesis: He was lying, and I knew it.
+
+q032
+Premise: The union and the company have not been able to agree on a new contract.
+Hypothesis: The company and the union have been negotiating a new contract.
+
+q133
+Premise: The analysis makes the assumption that there is no change in government policy.
+Hypothesis: There is a change in government policy.
+
+q128
+Premise: The main goal is to find a cure for cancer.
+Hypothesis: The main goal is to find a way to prevent cancer.
+
+q021
+Premise: It is difficult to believe that the author of such a masterpiece could have been only twenty-three years old when he wrote it.
+Hypothesis: The author of the masterpiece was only twenty-three years old when he wrote it.
+
+q187
+Premise: He was relieved.
+Hypothesis: He was no longer worried.
+
+q025
+Premise: The number of visitors to the website has increased.
+Hypothesis: The number of visitors to the website has not decreased.
+
+q012
+Premise: The coffee was so hot that it burned his tongue.
+Hypothesis: The coffee was so hot that it scalded his tongue.
+
+q129
+Premise: In spite of the cold weather, the flowers are blooming.
+Hypothesis: The flowers are blooming because of the warm weather.
+
+q154
+Premise: I looked down at my feet, then up at the sky.
+Hypothesis: I looked up at the sky, then down at my feet.
+
+q091
+Premise: He didn't mean to hurt her feelings.
+Hypothesis: He hurt her feelings.
+
+q173
+Premise: The recent increase in violence is a result of the economic recession.
+Hypothesis: The recent increase in violence is a result of the increase in poverty.
+
+q063
+Premise: He says that he is not interested in the money.
+Hypothesis: He is not interested in money.
+
+q130
+Premise: This isn't just a simple task.
+Hypothesis: This is a simple task.
+
+q058
+Premise: I didn't have enough money to buy a new car.
+Hypothesis: If I had enough money, I would buy a new car.
+
+q124
+Premise: I don't think so.
+Hypothesis: I don't think that's a good idea.
+
+q169
+Premise: The first step to take if you want to improve your writing is to read more.
+Hypothesis: You have to read more.
+
+q198
+Premise: Of course not.
+Hypothesis: Certainly not.
+
+q112
+Premise: It is difficult to be a good role model for your children when you are not a good role model for yourself.
+Hypothesis: You have to be a good role model for yourself.
+
+q167
+Premise: It is not unusual for people to move to a new city for a job.
+Hypothesis: People usually move to a new city for a job.
+
+q077
+Premise: I will be out of the office for the next two weeks on vacation.
+Hypothesis: I will be in the office tomorrow.
+
+q103
+Premise: I was one of the best students in my class.
+Hypothesis: I was the best student in my class.
+
+q062
+Premise: After the accident, she was unable to remember what had happened.
+Hypothesis: She could not remember the accident.
+
+q092
+Premise: The amendment made by this section shall take effect on the date of enactment of this Act.
+Hypothesis: This section amends the law.
+
+q207
+Premise: They were close to finding a cure for the disease.
+Hypothesis: The disease was incurable.
+
+q172
+Premise: The school board is considering a proposal to increase the length of the school day.
+Hypothesis: The school board is considering a proposal to increase the length of the school year.

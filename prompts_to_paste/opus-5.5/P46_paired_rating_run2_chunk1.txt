@@ -1,0 +1,311 @@
+This is a linguistics study on ambiguity in natural language inference. Below are 70 items, each a PREMISE and a HYPOTHESIS. For each item, rate how much the relationship between them (the hypothesis follows from the premise, is left open by it, or contradicts it) depends on how the premise is read: does the hypothesis follow under one reading of the premise but not under another? Judge each item on its own and independently of the others.
+
+Scale:
+1 = Under every sensible reading of the premise, the hypothesis relates to it the same way.
+2 = Between 1 and 3.
+3 = Under a second reading of the premise the relationship changes, but one reading clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings of the premise give different relationships; hard to pick one.
+
+Worked examples:
+
+Premise: "The bakery on Elm Street closes at six on Sundays."
+Hypothesis: "The bakery is open at 7 pm on Sundays."
+-> 1. Every reading of the premise contradicts the hypothesis.
+
+Premise: "Jake stopped by the bank on his way to work."
+Hypothesis: "Jake ran a financial errand before work."
+-> 3. Under the dominant (money bank) reading the hypothesis follows; under the rare river-bank reading it does not.
+
+Premise: "Old men and women were asked to board the bus first."
+Hypothesis: "Young women were asked to board the bus first."
+-> 4. If 'old' covers both, young women were not asked; if not, they were. Both readings are live.
+
+Premise: "Flying planes can be dangerous."
+Hypothesis: "Piloting aircraft can be risky."
+-> 5. Follows under the 'piloting' reading, not under the 'planes in the air' reading; the two are equally natural.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Items:
+
+q040
+Premise: The company's profits have tripled since it began its expansion into new markets.
+Hypothesis: The company's expansion into new markets is the reason why its profits have tripled.
+
+q084
+Premise: I find it difficult to believe that he was able to get the job done by himself.
+Hypothesis: He was able to get the job done by himself.
+
+q204
+Premise: In most cases, the disease is not deadly.
+Hypothesis: The disease is deadly.
+
+q094
+Premise: I will write a book.
+Hypothesis: I wrote a book.
+
+q133
+Premise: The analysis makes the assumption that there is no change in government policy.
+Hypothesis: There is a change in government policy.
+
+q124
+Premise: I don't think so.
+Hypothesis: I don't think that's a good idea.
+
+q193
+Premise: The fact that there are many different types of glass is evidence that it is a popular material.
+Hypothesis: Glass is a popular material.
+
+q079
+Premise: The company is looking for a new CEO.
+Hypothesis: The company has not found a new CEO.
+
+q196
+Premise: The good news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+Hypothesis: The bad news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+
+q044
+Premise: The animal was not injured in the accident.
+Hypothesis: The animal was not in the accident.
+
+q019
+Premise: The data show that the average American worker is better off than he was 40 years ago.
+Hypothesis: The average American worker is better off than he was 40 years ago.
+
+q007
+Premise: The novel was turned into a movie that was a huge success.
+Hypothesis: The novel was a huge success.
+
+q006
+Premise: It is not clear whether the city will be able to attract enough businesses to fill all the available space.
+Hypothesis: The city is trying to attract businesses to fill all the available space.
+
+q174
+Premise: The disease is passed on by the bite of an infected mosquito.
+Hypothesis: The disease is not passed on by contact with an infected person.
+
+q021
+Premise: It is difficult to believe that the author of such a masterpiece could have been only twenty-three years old when he wrote it.
+Hypothesis: The author of the masterpiece was only twenty-three years old when he wrote it.
+
+q069
+Premise: I wonder if the store is open.
+Hypothesis: I wonder if the store is closed.
+
+q074
+Premise: I wonder how he got the job.
+Hypothesis: He must have gotten the job because he's qualified.
+
+q095
+Premise: I think that the new software is not very user-friendly.
+Hypothesis: I think that the new software is user-friendly.
+
+q151
+Premise: I'm trying to get a handle on this new software.
+Hypothesis: This new software is giving me a lot of trouble.
+
+q039
+Premise: Because of the drought, the city's water supply will run out in two months.
+Hypothesis: The city's water supply will not last two months.
+
+q075
+Premise: The easiest way to solve the problem is to call a meeting.
+Hypothesis: The problem cannot be solved without a meeting.
+
+q153
+Premise: The study found that children who were read to more frequently had better reading comprehension skills.
+Hypothesis: Reading to children frequently leads to better reading comprehension skills.
+
+q031
+Premise: The company has been in trouble for some time, and its stock prices have been falling steadily.
+Hypothesis: The company's stock prices have been falling steadily because the company has been in trouble for some time.
+
+q116
+Premise: The rich are getting richer and the poor are getting poorer.
+Hypothesis: The middle class is getting smaller and the poor are getting poorer.
+
+q180
+Premise: All of the members of the team had to be replaced.
+Hypothesis: None of the members of the team were replaced.
+
+q139
+Premise: The night sky was so clear that it was as if you could reach up and touch the stars.
+Hypothesis: You could reach up and touch the stars.
+
+q128
+Premise: The main goal is to find a cure for cancer.
+Hypothesis: The main goal is to find a way to prevent cancer.
+
+q149
+Premise: We cannot simply sit by and watch as the world around us crumbles.
+Hypothesis: We must take action to prevent the world from crumbling.
+
+q096
+Premise: I don't think that the restaurant is very clean.
+Hypothesis: I think the restaurant is dirty.
+
+q092
+Premise: The amendment made by this section shall take effect on the date of enactment of this Act.
+Hypothesis: This section amends the law.
+
+q098
+Premise: I have a lot of friends who are artists.
+Hypothesis: Every single one of my friends is an artist.
+
+q183
+Premise: The company's new product is projected to increase sales by 20%.
+Hypothesis: If the company's new product is successful, it will increase sales by 20%.
+
+q117
+Premise: Social media has been shown to have a negative effect on self-esteem.
+Hypothesis: Self-esteem is related to social media use.
+
+q076
+Premise: It is not the case that I do not want to help.
+Hypothesis: I do not want to help.
+
+q173
+Premise: The recent increase in violence is a result of the economic recession.
+Hypothesis: The recent increase in violence is a result of the increase in poverty.
+
+q005
+Premise: It is clear that our current education system is not preparing students for the real world.
+Hypothesis: Students should be prepared for the real world by our current education system.
+
+q058
+Premise: I didn't have enough money to buy a new car.
+Hypothesis: If I had enough money, I would buy a new car.
+
+q113
+Premise: In many cases, an actor's career is likely to be determined by the role that he or she is best known for.
+Hypothesis: The role an actor is best known for will often determine his or her career.
+
+q050
+Premise: The research shows that happy people are more likely to be successful.
+Hypothesis: Unhappy people are more likely to be successful.
+
+q190
+Premise: The purpose of this study is to investigate the relationship between parent-child attachment and empathy.
+Hypothesis: Parent-child attachment is related to empathy.
+
+q157
+Premise: I don't know why she's always late.
+Hypothesis: She's always late because she doesn't know how to tell time.
+
+q102
+Premise: I'm not sure I'm ready to make that kind of commitment.
+Hypothesis: I'm not ready to make that kind of commitment.
+
+q188
+Premise: The theory that the decrease in demand for goods and services is the primary cause of the decrease in the employment rate has not been supported by the evidence.
+Hypothesis: The primary cause of the decrease in the employment rate has been the decrease in demand for goods and services.
+
+q155
+Premise: In the absence of the relevant facts, it is impossible to say whether or not the man is dead.
+Hypothesis: It is possible to say whether or not the man is alive.
+
+q159
+Premise: I'm like a fish out of water.
+Hypothesis: I'm not used to this.
+
+q099
+Premise: We can use this definition to help us see when we are acting selfishly.
+Hypothesis: We can use this definition to help us see when we are not acting selfishly.
+
+q082
+Premise: We should study the data and make a decision.
+Hypothesis: The data does not matter, we should just make a decision.
+
+q195
+Premise: She didn't so much mind the noise as the fact that it was coming from his room.
+Hypothesis: She minded the noise.
+
+q160
+Premise: I can't believe I won the lottery!
+Hypothesis: I can't believe I won the raffle!
+
+q156
+Premise: The new law will come into effect on January 1st.
+Hypothesis: The old law will cease to be in effect on January 1st.
+
+q143
+Premise: The company's expansion plans are to open new stores in the US.
+Hypothesis: The company already has stores in the US.
+
+q017
+Premise: The second question is whether the government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+Hypothesis: The government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+
+q009
+Premise: I'm not saying that it's going to be easy, but it's going to be worth it.
+Hypothesis: It's going to be easy.
+
+q032
+Premise: The union and the company have not been able to agree on a new contract.
+Hypothesis: The company and the union have been negotiating a new contract.
+
+q129
+Premise: In spite of the cold weather, the flowers are blooming.
+Hypothesis: The flowers are blooming because of the warm weather.
+
+q138
+Premise: They were not able to come to an agreement, so they parted ways.
+Hypothesis: They parted ways because they could not come to an agreement.
+
+q181
+Premise: In spite of their best efforts, the doctors were unable to save the patient.
+Hypothesis: The patient died.
+
+q024
+Premise: It is important to remember that every patient is different.
+Hypothesis: This treatment plan may not work for every patient.
+
+q042
+Premise: The schoolteacher is a very important figure in a child's life.
+Hypothesis: A schoolteacher can have a profound influence on a child's life.
+
+q203
+Premise: In general relativity, a black hole is a region of spacetime from which nothing, not even light, can escape.
+Hypothesis: In quantum mechanics, a black hole is a region of spacetime from which nothing, not even light, can escape.
+
+q087
+Premise: The study found that the use of the word "sucks" in daily conversation had doubled since 1990.
+Hypothesis: The use of the word "sucks" is becoming more and more common.
+
+q130
+Premise: This isn't just a simple task.
+Hypothesis: This is a simple task.
+
+q207
+Premise: They were close to finding a cure for the disease.
+Hypothesis: The disease was incurable.
+
+q081
+Premise: The poet had been living in the city for two years, but it was as if he had never left his hometown.
+Hypothesis: The poet had never left his hometown.
+
+q078
+Premise: The crowd turned to the man on the stage.
+Hypothesis: The crowd looked at the man on the stage.
+
+q185
+Premise: I don't think that we can blame them for their decision.
+Hypothesis: Their decision was not wrong.
+
+q210
+Premise: We need to come together and end this violence.
+Hypothesis: If we don't come together, this violence will never end.
+
+q112
+Premise: It is difficult to be a good role model for your children when you are not a good role model for yourself.
+Hypothesis: You have to be a good role model for yourself.
+
+q198
+Premise: Of course not.
+Hypothesis: Certainly not.
+
+q154
+Premise: I looked down at my feet, then up at the sky.
+Hypothesis: I looked up at the sky, then down at my feet.

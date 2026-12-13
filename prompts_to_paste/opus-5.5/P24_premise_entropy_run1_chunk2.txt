@@ -1,0 +1,79 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. For each sentence, list the distinct plausible readings (interpretations) that an ordinary English speaker might take from it, judged on its own with no surrounding context. Give each reading the probability that a reader would understand the sentence that way; the probabilities for one sentence should sum to 1. If a sentence has only one sensible reading, list just that reading with p = 1. Count only readings that differ in meaning, not paraphrases. Give at most 5 readings per sentence and describe each in at most 15 words.
+
+Example: "Jake stopped by the bank on his way to work." ->
+{"id": "q000", "readings": [{"reading": "He visited a financial bank.", "p": 0.92}, {"reading": "He stopped at a river bank.", "p": 0.08}]}
+
+Answer format: [{"id": "q001", "readings": [{"reading": "...", "p": 0.7}, {"reading": "...", "p": 0.3}]}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q080: The painting is not very good.
+q159: I'm like a fish out of water.
+q205: The report provides detailed evidence of the progress made in the last year.
+q038: I am happy to report that the company's financial situation has improved greatly.
+q111: I'm not saying that she's not beautiful.
+q037: They're not close to a solution.
+q057: The aim of the study was to improve the understanding of the factors that influence students' decisions to study abroad.
+q130: This isn't just a simple task.
+q093: It was as if the darkness was a physical thing, like a thick fog.
+q032: The union and the company have not been able to agree on a new contract.
+q125: It is not surprising that many people find fault with the government.
+q189: The poet often uses vivid imagery to create strong feelings in the reader.
+q156: The new law will come into effect on January 1st.
+q099: We can use this definition to help us see when we are acting selfishly.
+q175: I've been waiting for this day for years.
+q155: In the absence of the relevant facts, it is impossible to say whether or not the man is dead.
+q004: The government needs to be more transparent in order to gain the public's trust.
+q070: We should all be careful not to judge people by their appearances.
+q016: It is getting more and more difficult to find a job that pays well and offers good working conditions.
+q199: I was looking for my phone and then I realized it was in my hand.
+q136: All I want for Christmas is a new pair of shoes.
+q127: The school will be closed tomorrow due to the storm.
+q081: The poet had been living in the city for two years, but it was as if he had never left his hometown.
+q158: In spite of the evidence, the lawyer argued that his client was not guilty.
+q186: I have one of the best jobs in the world.
+q202: I wanted to believe him, but I just couldn't.
+q162: At first glance, it may appear that the two paintings are similar.
+q146: If a person has a right to life, then that person has a right to the basic necessities of life.
+q138: They were not able to come to an agreement, so they parted ways.
+q006: It is not clear whether the city will be able to attract enough businesses to fill all the available space.
+q142: One purpose of the article is to discuss the pros and cons of the death penalty.
+q163: I always feel more comfortable when I am at home.
+q096: I don't think that the restaurant is very clean.
+q025: The number of visitors to the website has increased.
+q165: Even the best athletes have to practice regularly to stay in shape.
+q154: I looked down at my feet, then up at the sky.
+q053: It was not until the 17th century that the city began to grow rapidly.
+q045: They never suspected that their new babysitter was a murderer.
+q157: I don't know why she's always late.
+q112: It is difficult to be a good role model for your children when you are not a good role model for yourself.
+q071: My teacher is grading my paper, and I'm anxious about what she'll say.
+q172: The school board is considering a proposal to increase the length of the school day.
+q113: In many cases, an actor's career is likely to be determined by the role that he or she is best known for.
+q017: The second question is whether the government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+q160: I can't believe I won the lottery!
+q141: They will also be asked to decide whether the verdict should be set aside.
+q193: The fact that there are many different types of glass is evidence that it is a popular material.
+q047: He has a meeting with his boss at 3:00 p.m.
+q085: They discovered that the plant had, for the first time, produced a new type of flower.
+q161: It is hard to believe that a show that was once so popular is now struggling to find viewers.
+q126: In spite of the recession, many people are still going out to eat at restaurants.
+q195: She didn't so much mind the noise as the fact that it was coming from his room.
+q058: I didn't have enough money to buy a new car.
+q028: I'm not very concerned about it.
+q008: I'm sorry, but I don't think I can help you.
+q033: The sun was setting behind the mountains.
+q119: The athlete was very dehydrated after the race.
+q026: The council has not provided any evidence that the building is unsafe.
+q083: It was important to her that she finish the project on time.
+q104: I'm not sure I can do this.
+q153: The study found that children who were read to more frequently had better reading comprehension skills.
+q067: We will be able to increase our production by 10 percent if we can get the additional machinery.
+q076: It is not the case that I do not want to help.
+q108: I don't think that online learning can replace traditional learning.
+q010: The United Nations has to have a system for monitoring compliance with human rights treaties.
+q090: John was not at home, and so I couldn't give him the message.
+q109: The novel was well-received by critics.
+q182: It is my belief that the earth is round.
+q210: We need to come together and end this violence.
+q101: A new study suggests that the decline in the number of family farms has led to a decline in the quality of life in rural communities.

@@ -1,0 +1,289 @@
+This is a linguistics study on ambiguity in natural language inference. Below are 70 items, each a PREMISE and a HYPOTHESIS. For each item, list the distinct plausible readings of the PREMISE that an ordinary English speaker might take from it. Give each reading (a) the probability that a reader would understand the premise that way (the probabilities for one item should sum to 1), and (b) the relationship of the hypothesis to the premise under that reading: "entailment" (the hypothesis follows), "neutral" (left open) or "contradiction". If the premise has only one sensible reading, list just that reading with p = 1. Count only readings that differ in meaning. Give at most 5 readings per item and describe each in at most 15 words.
+
+Example: Premise: "Jake stopped by the bank on his way to work." Hypothesis: "Jake ran a financial errand before work." ->
+{"id": "q000", "readings": [{"reading": "He visited a financial bank.", "p": 0.92, "label": "entailment"}, {"reading": "He stopped at a river bank.", "p": 0.08, "label": "contradiction"}]}
+
+Answer format: [{"id": "q001", "readings": [{"reading": "...", "p": 0.7, "label": "entailment"}, {"reading": "...", "p": 0.3, "label": "neutral"}]}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Items:
+
+q179
+Premise: It is a good idea to save money.
+Hypothesis: It is a good idea to have an emergency fund.
+
+q074
+Premise: I wonder how he got the job.
+Hypothesis: He must have gotten the job because he's qualified.
+
+q053
+Premise: It was not until the 17th century that the city began to grow rapidly.
+Hypothesis: The city was founded in the 17th century.
+
+q193
+Premise: The fact that there are many different types of glass is evidence that it is a popular material.
+Hypothesis: Glass is a popular material.
+
+q115
+Premise: The economy is in a recession, and the stock market is crashing.
+Hypothesis: The recession is causing the stock market to crash.
+
+q157
+Premise: I don't know why she's always late.
+Hypothesis: She's always late because she doesn't know how to tell time.
+
+q194
+Premise: The use of the machines is not necessarily restricted to authorized personnel.
+Hypothesis: The use of the machines is restricted to authorized personnel.
+
+q196
+Premise: The good news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+Hypothesis: The bad news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+
+q008
+Premise: I'm sorry, but I don't think I can help you.
+Hypothesis: I cannot help you.
+
+q161
+Premise: It is hard to believe that a show that was once so popular is now struggling to find viewers.
+Hypothesis: A show that was once so popular is now struggling to find viewers.
+
+q042
+Premise: The schoolteacher is a very important figure in a child's life.
+Hypothesis: A schoolteacher can have a profound influence on a child's life.
+
+q039
+Premise: Because of the drought, the city's water supply will run out in two months.
+Hypothesis: The city's water supply will not last two months.
+
+q090
+Premise: John was not at home, and so I couldn't give him the message.
+Hypothesis: If John had been at home, I could have given him the message.
+
+q098
+Premise: I have a lot of friends who are artists.
+Hypothesis: Every single one of my friends is an artist.
+
+q125
+Premise: It is not surprising that many people find fault with the government.
+Hypothesis: The government is not perfect.
+
+q210
+Premise: We need to come together and end this violence.
+Hypothesis: If we don't come together, this violence will never end.
+
+q070
+Premise: We should all be careful not to judge people by their appearances.
+Hypothesis: People are often judged by their appearances.
+
+q051
+Premise: All things being equal, she would have chosen the job in New York.
+Hypothesis: She chose the job in New York.
+
+q205
+Premise: The report provides detailed evidence of the progress made in the last year.
+Hypothesis: The report provides detailed evidence of the lack of progress made in the last year.
+
+q139
+Premise: The night sky was so clear that it was as if you could reach up and touch the stars.
+Hypothesis: You could reach up and touch the stars.
+
+q084
+Premise: I find it difficult to believe that he was able to get the job done by himself.
+Hypothesis: He was able to get the job done by himself.
+
+q031
+Premise: The company has been in trouble for some time, and its stock prices have been falling steadily.
+Hypothesis: The company's stock prices have been falling steadily because the company has been in trouble for some time.
+
+q075
+Premise: The easiest way to solve the problem is to call a meeting.
+Hypothesis: The problem cannot be solved without a meeting.
+
+q135
+Premise: If I had a lot of money, I would go on a vacation.
+Hypothesis: I am going on a vacation.
+
+q166
+Premise: He would be a great president if he was more level-headed.
+Hypothesis: He's not level-headed.
+
+q183
+Premise: The company's new product is projected to increase sales by 20%.
+Hypothesis: If the company's new product is successful, it will increase sales by 20%.
+
+q005
+Premise: It is clear that our current education system is not preparing students for the real world.
+Hypothesis: Students should be prepared for the real world by our current education system.
+
+q127
+Premise: The school will be closed tomorrow due to the storm.
+Hypothesis: The school will be closed tomorrow due to the power outage.
+
+q184
+Premise: She didn't want to give up her dream of becoming a doctor.
+Hypothesis: She gave up her dream of becoming a doctor.
+
+q162
+Premise: At first glance, it may appear that the two paintings are similar.
+Hypothesis: The two paintings are not similar.
+
+q030
+Premise: My car has been making a strange noise for the past few days.
+Hypothesis: My car has been making a strange noise for the past few weeks.
+
+q206
+Premise: We can't wait to see what will happen.
+Hypothesis: We are curious to see what will happen.
+
+q164
+Premise: It's not too late to change your mind.
+Hypothesis: You shouldn't change your mind.
+
+q122
+Premise: The coffee beans are roasted and then ground up before being brewed.
+Hypothesis: Roasting the beans is the first step.
+
+q073
+Premise: The school district has to adopt a balanced budget.
+Hypothesis: The school district has to adopt a budget that does not exceed its revenue.
+
+q068
+Premise: I'm not going to the party because I don't know anyone there.
+Hypothesis: I'm not going to the party because I'm not invited.
+
+q203
+Premise: In general relativity, a black hole is a region of spacetime from which nothing, not even light, can escape.
+Hypothesis: In quantum mechanics, a black hole is a region of spacetime from which nothing, not even light, can escape.
+
+q163
+Premise: I always feel more comfortable when I am at home.
+Hypothesis: I never feel more comfortable than when I am at home.
+
+q047
+Premise: He has a meeting with his boss at 3:00 p.m.
+Hypothesis: It is 3:00 p.m.
+
+q145
+Premise: A recent study found that people who regularly eat fish are less likely to develop Alzheimer's disease.
+Hypothesis: People who eat fish are less likely to develop Alzheimer's.
+
+q011
+Premise: The proposal is that we increase our investment in the company by 10%.
+Hypothesis: We should increase our investment in the company by 10%.
+
+q192
+Premise: The new hospital is close to the interstate, making it easy for patients to get there.
+Hypothesis: It is easy to get to the new hospital.
+
+q101
+Premise: A new study suggests that the decline in the number of family farms has led to a decline in the quality of life in rural communities.
+Hypothesis: The decline in the number of family farms has led to a decline in the quality of life in rural communities.
+
+q010
+Premise: The United Nations has to have a system for monitoring compliance with human rights treaties.
+Hypothesis: The United Nations has a system for monitoring compliance with human rights treaties.
+
+q110
+Premise: The company has been asked to provide more information about the new product.
+Hypothesis: The company has provided more information about the new product.
+
+q037
+Premise: They're not close to a solution.
+Hypothesis: They're far from a solution.
+
+q045
+Premise: They never suspected that their new babysitter was a murderer.
+Hypothesis: The babysitter was not a murderer.
+
+q082
+Premise: We should study the data and make a decision.
+Hypothesis: The data does not matter, we should just make a decision.
+
+q069
+Premise: I wonder if the store is open.
+Hypothesis: I wonder if the store is closed.
+
+q178
+Premise: In this village, there is a belief that if you leave a baby alone in the forest, the fairies will take it.
+Hypothesis: If you leave a baby alone in the forest, the fairies will take it.
+
+q143
+Premise: The company's expansion plans are to open new stores in the US.
+Hypothesis: The company already has stores in the US.
+
+q002
+Premise: In the 1970s, the upper floors of the building were converted into apartments.
+Hypothesis: In the 1980s, the upper floors of the building were converted into apartments.
+
+q199
+Premise: I was looking for my phone and then I realized it was in my hand.
+Hypothesis: I was looking for my keys and then I realized they were in my hand.
+
+q056
+Premise: I can't believe that he ate an entire pizza by himself.
+Hypothesis: He ate an entire pizza by himself.
+
+q013
+Premise: I'm afraid the cat was hit by a car.
+Hypothesis: The cat was not hit by a car.
+
+q160
+Premise: I can't believe I won the lottery!
+Hypothesis: I can't believe I won the raffle!
+
+q071
+Premise: My teacher is grading my paper, and I'm anxious about what she'll say.
+Hypothesis: I'm anxious about what my teacher will say when she grades my paper.
+
+q113
+Premise: In many cases, an actor's career is likely to be determined by the role that he or she is best known for.
+Hypothesis: The role an actor is best known for will often determine his or her career.
+
+q177
+Premise: In a recent study, it was shown that people who eat breakfast are less likely to be obese.
+Hypothesis: People who eat breakfast are less likely to be obese.
+
+q153
+Premise: The study found that children who were read to more frequently had better reading comprehension skills.
+Hypothesis: Reading to children frequently leads to better reading comprehension skills.
+
+q144
+Premise: He didn't see the big picture.
+Hypothesis: He was missing the point.
+
+q018
+Premise: I am confident that we will be able to achieve our goal.
+Hypothesis: Our goal is achievable.
+
+q100
+Premise: The workers went on strike because they were not being paid enough.
+Hypothesis: The workers are not being paid.
+
+q072
+Premise: It is important to remember that you are not alone.
+Hypothesis: You are not alone in this struggle.
+
+q026
+Premise: The council has not provided any evidence that the building is unsafe.
+Hypothesis: The council has not provided any evidence that the building is safe.
+
+q029
+Premise: I heard that the cat was stuck in the tree.
+Hypothesis: The cat was not stuck in the tree.
+
+q048
+Premise: In some cases, the company's treasurer may be authorized to borrow funds on behalf of the company.
+Hypothesis: The treasurer is not authorized to borrow funds.
+
+q108
+Premise: I don't think that online learning can replace traditional learning.
+Hypothesis: Online learning is a type of traditional learning.
+
+q118
+Premise: I was not so much angry with her as I was disappointed.
+Hypothesis: I was angry with her.
+
+q150
+Premise: I was so exhausted from my work that I didn't have the energy to go to the gym.
+Hypothesis: I didn't go to the gym because I was lazy.

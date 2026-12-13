@@ -1,0 +1,26 @@
+.venv/
+.nltk_data/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+.DS_Store
+results/_synthetic/
+
+# private: rater names
+data/private/
+data/human_ratings/raw/*
+!data/human_ratings/raw/README.md
+data/types/raw/*
+!data/types/raw/README.md
+results/_cache.pkl
+
+# not needed in the public repo
+tools/
+src/html_templates/
+scripts/build_tools.py
+tests/test_js_parity.py
+docs/message_to_raters.md
+.Rhistory
+data/synthetic/
+group17_*.pdf

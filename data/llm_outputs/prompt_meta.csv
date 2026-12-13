@@ -1,0 +1,73 @@
+pid,model,model_name,date,temporary_chat,chat_setup,condition,method,run,chunk,seed,n_parts,extraction_note,n_warnings
+P01,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,1,1,1285322322,1,,0
+P02,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,1,1,1285322322,1,,0
+P03,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,1,1,1285322322,1,,0
+P04,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,1,2,1285322322,1,,0
+P05,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,1,2,1285322322,1,,0
+P06,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,1,2,1285322322,1,,0
+P07,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,1,3,1285322322,1,,0
+P08,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,1,3,1285322322,1,,0
+P09,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,1,3,1285322322,1,,0
+P10,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,1,1,324128406,1,,0
+P11,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,1,1,324128406,1,,0
+P12,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,1,1,324128406,1,,0
+P13,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,1,2,324128406,1,,0
+P14,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,1,2,324128406,1,,0
+P15,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,1,2,324128406,1,,0
+P16,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,1,3,324128406,1,,0
+P17,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,1,3,324128406,1,,0
+P18,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,1,3,324128406,1,,0
+P19,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,entropy,1,1,195437686,1,,0
+P20,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,entropy,1,1,195437686,1,,0
+P21,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,entropy,1,1,195437686,1,,0
+P22,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,entropy,1,2,195437686,1,,0
+P23,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,entropy,1,2,195437686,1,,0
+P24,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,entropy,1,2,195437686,1,,0
+P25,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,entropy,1,3,195437686,1,,0
+P26,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,entropy,1,3,195437686,1,,0
+P27,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,entropy,1,3,195437686,1,,0
+P28,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,entropy,1,1,1162274794,1,,0
+P29,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,entropy,1,1,1162274794,1,,0
+P30,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,entropy,1,1,1162274794,1,,0
+P31,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,entropy,1,2,1162274794,1,,0
+P32,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,entropy,1,2,1162274794,1,,0
+P33,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,entropy,1,2,1162274794,1,,0
+P34,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,entropy,1,3,1162274794,1,,0
+P35,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,entropy,1,3,1162274794,1,,0
+P36,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,entropy,1,3,1162274794,1,,0
+P37,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,2,1,1268544743,1,,0
+P38,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,2,1,1268544743,1,,0
+P39,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,2,1,1268544743,1,,0
+P40,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,2,2,1268544743,1,,0
+P41,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,2,2,1268544743,1,,0
+P42,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,2,2,1268544743,1,,0
+P43,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,2,3,1268544743,1,,0
+P44,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,2,3,1268544743,1,,0
+P45,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,2,3,1268544743,1,,0
+P46,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,2,1,307351339,1,,0
+P47,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,2,1,307351339,1,,0
+P48,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,2,1,307351339,1,,0
+P49,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,2,2,307351339,1,,0
+P50,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,2,2,307351339,1,,0
+P51,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,2,2,307351339,1,,0
+P52,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,2,3,307351339,1,,0
+P53,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,2,3,307351339,1,,0
+P54,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,2,3,307351339,1,,0
+P55,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,3,1,1251767668,1,,0
+P56,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,3,1,1251767668,1,,0
+P57,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,3,1,1251767668,1,,0
+P58,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,3,2,1251767668,1,,0
+P59,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,3,2,1251767668,1,,0
+P60,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,3,2,1251767668,1,,0
+P61,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",premise,rating,3,3,1251767668,1,,0
+P62,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,3,3,1251767668,1,,0
+P63,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",premise,rating,3,3,1251767668,1,,0
+P64,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,3,1,290573752,1,,0
+P65,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,3,1,290573752,1,,0
+P66,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,3,1,290573752,1,,0
+P67,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,3,2,290573752,1,,0
+P68,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,3,2,290573752,1,,0
+P69,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,3,2,290573752,1,,0
+P70,gemini,4 Hydrogen,2026-12-09,True,"regular chat (temporary chat only offers Auto routing), model fixed to 4 Hydrogen, memory and personalization off",paired,rating,3,3,290573752,1,,0
+P71,opus-5.5,Opus 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,3,3,290573752,1,,0
+P72,sonnet-5.5,Sonnet 5.5,2026-12-09,True,"temporary chat, memory off",paired,rating,3,3,290573752,1,,0

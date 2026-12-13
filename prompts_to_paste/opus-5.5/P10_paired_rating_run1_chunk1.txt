@@ -1,0 +1,311 @@
+This is a linguistics study on ambiguity in natural language inference. Below are 70 items, each a PREMISE and a HYPOTHESIS. For each item, rate how much the relationship between them (the hypothesis follows from the premise, is left open by it, or contradicts it) depends on how the premise is read: does the hypothesis follow under one reading of the premise but not under another? Judge each item on its own and independently of the others.
+
+Scale:
+1 = Under every sensible reading of the premise, the hypothesis relates to it the same way.
+2 = Between 1 and 3.
+3 = Under a second reading of the premise the relationship changes, but one reading clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings of the premise give different relationships; hard to pick one.
+
+Worked examples:
+
+Premise: "The bakery on Elm Street closes at six on Sundays."
+Hypothesis: "The bakery is open at 7 pm on Sundays."
+-> 1. Every reading of the premise contradicts the hypothesis.
+
+Premise: "Jake stopped by the bank on his way to work."
+Hypothesis: "Jake ran a financial errand before work."
+-> 3. Under the dominant (money bank) reading the hypothesis follows; under the rare river-bank reading it does not.
+
+Premise: "Old men and women were asked to board the bus first."
+Hypothesis: "Young women were asked to board the bus first."
+-> 4. If 'old' covers both, young women were not asked; if not, they were. Both readings are live.
+
+Premise: "Flying planes can be dangerous."
+Hypothesis: "Piloting aircraft can be risky."
+-> 5. Follows under the 'piloting' reading, not under the 'planes in the air' reading; the two are equally natural.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Items:
+
+q028
+Premise: I'm not very concerned about it.
+Hypothesis: I'm not concerned about it.
+
+q047
+Premise: He has a meeting with his boss at 3:00 p.m.
+Hypothesis: It is 3:00 p.m.
+
+q138
+Premise: They were not able to come to an agreement, so they parted ways.
+Hypothesis: They parted ways because they could not come to an agreement.
+
+q197
+Premise: I am afraid that the meeting tomorrow will be canceled.
+Hypothesis: The meeting tomorrow will be canceled.
+
+q145
+Premise: A recent study found that people who regularly eat fish are less likely to develop Alzheimer's disease.
+Hypothesis: People who eat fish are less likely to develop Alzheimer's.
+
+q121
+Premise: The decrease in availability of jobs is due to the decrease in funding.
+Hypothesis: The decrease in funding is due to the decrease in availability of jobs.
+
+q039
+Premise: Because of the drought, the city's water supply will run out in two months.
+Hypothesis: The city's water supply will not last two months.
+
+q038
+Premise: I am happy to report that the company's financial situation has improved greatly.
+Hypothesis: The company's financial situation has improved greatly.
+
+q186
+Premise: I have one of the best jobs in the world.
+Hypothesis: I have the best job in the world.
+
+q065
+Premise: The company's success is dependent on its ability to attract and retain top talent.
+Hypothesis: The company's ability to attract and retain top talent is the result of its success.
+
+q093
+Premise: It was as if the darkness was a physical thing, like a thick fog.
+Hypothesis: The darkness was like a fog.
+
+q177
+Premise: In a recent study, it was shown that people who eat breakfast are less likely to be obese.
+Hypothesis: People who eat breakfast are less likely to be obese.
+
+q089
+Premise: In many ways, the American Revolution was a direct result of the Seven Years' War.
+Hypothesis: The Seven Years' War was not the only reason for the American Revolution.
+
+q200
+Premise: We should always be grateful for what we have.
+Hypothesis: Being grateful is always a good thing.
+
+q079
+Premise: The company is looking for a new CEO.
+Hypothesis: The company has not found a new CEO.
+
+q025
+Premise: The number of visitors to the website has increased.
+Hypothesis: The number of visitors to the website has not decreased.
+
+q082
+Premise: We should study the data and make a decision.
+Hypothesis: The data does not matter, we should just make a decision.
+
+q176
+Premise: They are not the kind of people who would take advantage of a situation like this.
+Hypothesis: Taking advantage of a situation like this is not the right thing to do.
+
+q195
+Premise: She didn't so much mind the noise as the fact that it was coming from his room.
+Hypothesis: She minded the noise.
+
+q129
+Premise: In spite of the cold weather, the flowers are blooming.
+Hypothesis: The flowers are blooming because of the warm weather.
+
+q124
+Premise: I don't think so.
+Hypothesis: I don't think that's a good idea.
+
+q209
+Premise: I have been going to the same barber for the past year.
+Hypothesis: I have been going to the same barber for the past two years.
+
+q175
+Premise: I've been waiting for this day for years.
+Hypothesis: I've been dreading this day for years.
+
+q136
+Premise: All I want for Christmas is a new pair of shoes.
+Hypothesis: I don't need anything else for Christmas, just a new pair of shoes.
+
+q037
+Premise: They're not close to a solution.
+Hypothesis: They're far from a solution.
+
+q035
+Premise: I'm not at all sure that I want to go.
+Hypothesis: I'm certain that I don't want to go.
+
+q131
+Premise: The fact that he was able to do it without any training is a testament to his natural ability.
+Hypothesis: The fact that he was able to do it without any training is a testament to his determination.
+
+q169
+Premise: The first step to take if you want to improve your writing is to read more.
+Hypothesis: You have to read more.
+
+q199
+Premise: I was looking for my phone and then I realized it was in my hand.
+Hypothesis: I was looking for my keys and then I realized they were in my hand.
+
+q182
+Premise: It is my belief that the earth is round.
+Hypothesis: I am certain that the earth is round.
+
+q189
+Premise: The poet often uses vivid imagery to create strong feelings in the reader.
+Hypothesis: The poet often uses simple language to create strong feelings in the reader.
+
+q030
+Premise: My car has been making a strange noise for the past few days.
+Hypothesis: My car has been making a strange noise for the past few weeks.
+
+q032
+Premise: The union and the company have not been able to agree on a new contract.
+Hypothesis: The company and the union have been negotiating a new contract.
+
+q051
+Premise: All things being equal, she would have chosen the job in New York.
+Hypothesis: She chose the job in New York.
+
+q041
+Premise: The mere fact that the accused was not at the scene of the crime is not enough to prove innocence.
+Hypothesis: The accused was not at the scene of the crime.
+
+q034
+Premise: The data collected in the study showed that there was a correlation between sleep deprivation and poor grades.
+Hypothesis: The data collected in the study showed that there was a correlation between sleep deprivation and poor health.
+
+q180
+Premise: All of the members of the team had to be replaced.
+Hypothesis: None of the members of the team were replaced.
+
+q105
+Premise: The coffee spilled all over the pristine white tablecloth.
+Hypothesis: The tablecloth was pristine white before the coffee spilled all over it.
+
+q149
+Premise: We cannot simply sit by and watch as the world around us crumbles.
+Hypothesis: We must take action to prevent the world from crumbling.
+
+q151
+Premise: I'm trying to get a handle on this new software.
+Hypothesis: This new software is giving me a lot of trouble.
+
+q134
+Premise: They arrived at the hotel at 3 PM.
+Hypothesis: They departed from the hotel at 3 PM.
+
+q147
+Premise: It's hard to say.
+Hypothesis: It's hard to know.
+
+q017
+Premise: The second question is whether the government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+Hypothesis: The government may condition the receipt of LSC funds on compliance with the Act's restrictions.
+
+q050
+Premise: The research shows that happy people are more likely to be successful.
+Hypothesis: Unhappy people are more likely to be successful.
+
+q083
+Premise: It was important to her that she finish the project on time.
+Hypothesis: It was important to her that she finish the project on time and within budget.
+
+q179
+Premise: It is a good idea to save money.
+Hypothesis: It is a good idea to have an emergency fund.
+
+q055
+Premise: It is estimated that as many as 20% of the population may suffer from some form of color blindness.
+Hypothesis: Some form of color blindness may affect as many as 20% of the population.
+
+q187
+Premise: He was relieved.
+Hypothesis: He was no longer worried.
+
+q100
+Premise: The workers went on strike because they were not being paid enough.
+Hypothesis: The workers are not being paid.
+
+q001
+Premise: I'm not sure if I understand.
+Hypothesis: I don't understand.
+
+q022
+Premise: I am not trying to downplay the seriousness of the situation.
+Hypothesis: The situation is not serious.
+
+q031
+Premise: The company has been in trouble for some time, and its stock prices have been falling steadily.
+Hypothesis: The company's stock prices have been falling steadily because the company has been in trouble for some time.
+
+q185
+Premise: I don't think that we can blame them for their decision.
+Hypothesis: Their decision was not wrong.
+
+q157
+Premise: I don't know why she's always late.
+Hypothesis: She's always late because she doesn't know how to tell time.
+
+q116
+Premise: The rich are getting richer and the poor are getting poorer.
+Hypothesis: The middle class is getting smaller and the poor are getting poorer.
+
+q133
+Premise: The analysis makes the assumption that there is no change in government policy.
+Hypothesis: There is a change in government policy.
+
+q152
+Premise: The cashier counted the money and then handed it back to me.
+Hypothesis: I handed the cashier the money.
+
+q146
+Premise: If a person has a right to life, then that person has a right to the basic necessities of life.
+Hypothesis: A person has a right to the basic necessities of life.
+
+q112
+Premise: It is difficult to be a good role model for your children when you are not a good role model for yourself.
+Hypothesis: You have to be a good role model for yourself.
+
+q072
+Premise: It is important to remember that you are not alone.
+Hypothesis: You are not alone in this struggle.
+
+q203
+Premise: In general relativity, a black hole is a region of spacetime from which nothing, not even light, can escape.
+Hypothesis: In quantum mechanics, a black hole is a region of spacetime from which nothing, not even light, can escape.
+
+q153
+Premise: The study found that children who were read to more frequently had better reading comprehension skills.
+Hypothesis: Reading to children frequently leads to better reading comprehension skills.
+
+q106
+Premise: We can be sure that the future will be better than the present.
+Hypothesis: The future will be better than the present.
+
+q173
+Premise: The recent increase in violence is a result of the economic recession.
+Hypothesis: The recent increase in violence is a result of the increase in poverty.
+
+q102
+Premise: I'm not sure I'm ready to make that kind of commitment.
+Hypothesis: I'm not ready to make that kind of commitment.
+
+q064
+Premise: In this study, we sought to determine the extent to which people use social media.
+Hypothesis: In this study, we sought to determine the extent to which people use traditional media.
+
+q119
+Premise: The athlete was very dehydrated after the race.
+Hypothesis: The athlete had lost a lot of fluids during the race.
+
+q056
+Premise: I can't believe that he ate an entire pizza by himself.
+Hypothesis: He ate an entire pizza by himself.
+
+q073
+Premise: The school district has to adopt a balanced budget.
+Hypothesis: The school district has to adopt a budget that does not exceed its revenue.
+
+q078
+Premise: The crowd turned to the man on the stage.
+Hypothesis: The crowd looked at the man on the stage.

@@ -1,0 +1,79 @@
+This is a linguistics study on how ambiguous English sentences are. Below are 70 sentences. For each sentence, list the distinct plausible readings (interpretations) that an ordinary English speaker might take from it, judged on its own with no surrounding context. Give each reading the probability that a reader would understand the sentence that way; the probabilities for one sentence should sum to 1. If a sentence has only one sensible reading, list just that reading with p = 1. Count only readings that differ in meaning, not paraphrases. Give at most 5 readings per sentence and describe each in at most 15 words.
+
+Example: "Jake stopped by the bank on his way to work." ->
+{"id": "q000", "readings": [{"reading": "He visited a financial bank.", "p": 0.92}, {"reading": "He stopped at a river bank.", "p": 0.08}]}
+
+Answer format: [{"id": "q001", "readings": [{"reading": "...", "p": 0.7}, {"reading": "...", "p": 0.3}]}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Sentences:
+q140: I have to complete this report by 5 p.m.
+q178: In this village, there is a belief that if you leave a baby alone in the forest, the fairies will take it.
+q114: They will be working hard all day long.
+q005: It is clear that our current education system is not preparing students for the real world.
+q079: The company is looking for a new CEO.
+q074: I wonder how he got the job.
+q137: The cashier counted the money and then handed it back to the customer.
+q148: The strategic plan should be flexible enough to accommodate changes in the company's goals.
+q097: The novel has been praised for its insights into the human condition.
+q042: The schoolteacher is a very important figure in a child's life.
+q040: The company's profits have tripled since it began its expansion into new markets.
+q068: I'm not going to the party because I don't know anyone there.
+q152: The cashier counted the money and then handed it back to me.
+q191: The effects of the disease are not yet fully understood.
+q056: I can't believe that he ate an entire pizza by himself.
+q116: The rich are getting richer and the poor are getting poorer.
+q187: He was relieved.
+q196: The good news is that we have a new, cheap and very effective vaccine to prevent this terrible disease.
+q030: My car has been making a strange noise for the past few days.
+q200: We should always be grateful for what we have.
+q039: Because of the drought, the city's water supply will run out in two months.
+q031: The company has been in trouble for some time, and its stock prices have been falling steadily.
+q204: In most cases, the disease is not deadly.
+q061: A study by the American Academy of Pediatrics found that many parents are reluctant to have their children vaccinated.
+q087: The study found that the use of the word "sucks" in daily conversation had doubled since 1990.
+q015: I am failing English.
+q132: It's raining.
+q135: If I had a lot of money, I would go on a vacation.
+q102: I'm not sure I'm ready to make that kind of commitment.
+q192: The new hospital is close to the interstate, making it easy for patients to get there.
+q194: The use of the machines is not necessarily restricted to authorized personnel.
+q149: We cannot simply sit by and watch as the world around us crumbles.
+q166: He would be a great president if he was more level-headed.
+q168: We need to be able to adapt to the changing world around us.
+q073: The school district has to adopt a balanced budget.
+q082: We should study the data and make a decision.
+q207: They were close to finding a cure for the disease.
+q118: I was not so much angry with her as I was disappointed.
+q095: I think that the new software is not very user-friendly.
+q078: The crowd turned to the man on the stage.
+q173: The recent increase in violence is a result of the economic recession.
+q048: In some cases, the company's treasurer may be authorized to borrow funds on behalf of the company.
+q044: The animal was not injured in the accident.
+q124: I don't think so.
+q144: He didn't see the big picture.
+q123: The boy had trouble hearing out of his left ear.
+q003: The restaurant was very noisy, and the service was terrible.
+q002: In the 1970s, the upper floors of the building were converted into apartments.
+q050: The research shows that happy people are more likely to be successful.
+q110: The company has been asked to provide more information about the new product.
+q208: I'm getting a little sick of your complaints.
+q190: The purpose of this study is to investigate the relationship between parent-child attachment and empathy.
+q094: I will write a book.
+q084: I find it difficult to believe that he was able to get the job done by himself.
+q131: The fact that he was able to do it without any training is a testament to his natural ability.
+q176: They are not the kind of people who would take advantage of a situation like this.
+q046: It is a popular belief that extraterrestrial life exists in our universe.
+q203: In general relativity, a black hole is a region of spacetime from which nothing, not even light, can escape.
+q177: In a recent study, it was shown that people who eat breakfast are less likely to be obese.
+q197: I am afraid that the meeting tomorrow will be canceled.
+q188: The theory that the decrease in demand for goods and services is the primary cause of the decrease in the employment rate has not been supported by the evidence.
+q092: The amendment made by this section shall take effect on the date of enactment of this Act.
+q091: He didn't mean to hurt her feelings.
+q013: I'm afraid the cat was hit by a car.
+q150: I was so exhausted from my work that I didn't have the energy to go to the gym.
+q012: The coffee was so hot that it burned his tongue.
+q035: I'm not at all sure that I want to go.
+q054: In a recent study, a team of economists from the University of Chicago and the University of Pennsylvania estimated that a change in interest rates of 0.5 percent would have a large effect on consumer spending.
+q145: A recent study found that people who regularly eat fish are less likely to develop Alzheimer's disease.
+q051: All things being equal, she would have chosen the job in New York.

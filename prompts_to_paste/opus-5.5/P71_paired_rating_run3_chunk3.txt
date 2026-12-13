@@ -1,0 +1,311 @@
+This is a linguistics study on ambiguity in natural language inference. Below are 70 items, each a PREMISE and a HYPOTHESIS. For each item, rate how much the relationship between them (the hypothesis follows from the premise, is left open by it, or contradicts it) depends on how the premise is read: does the hypothesis follow under one reading of the premise but not under another? Judge each item on its own and independently of the others.
+
+Scale:
+1 = Under every sensible reading of the premise, the hypothesis relates to it the same way.
+2 = Between 1 and 3.
+3 = Under a second reading of the premise the relationship changes, but one reading clearly dominates.
+4 = Between 3 and 5.
+5 = Several competing readings of the premise give different relationships; hard to pick one.
+
+Worked examples:
+
+Premise: "The bakery on Elm Street closes at six on Sundays."
+Hypothesis: "The bakery is open at 7 pm on Sundays."
+-> 1. Every reading of the premise contradicts the hypothesis.
+
+Premise: "Jake stopped by the bank on his way to work."
+Hypothesis: "Jake ran a financial errand before work."
+-> 3. Under the dominant (money bank) reading the hypothesis follows; under the rare river-bank reading it does not.
+
+Premise: "Old men and women were asked to board the bus first."
+Hypothesis: "Young women were asked to board the bus first."
+-> 4. If 'old' covers both, young women were not asked; if not, they were. Both readings are live.
+
+Premise: "Flying planes can be dangerous."
+Hypothesis: "Piloting aircraft can be risky."
+-> 5. Follows under the 'piloting' reading, not under the 'planes in the air' reading; the two are equally natural.
+
+Answer format: [{"id": "q001", "rating": 3}, {"id": "q002", "rating": 1}, ...]
+Output ONLY the JSON array: no explanation, no markdown, no code fences. Include every id exactly once, using the ids exactly as given.
+
+Items:
+
+q027
+Premise: I was looking for my glasses and couldn't find them anywhere.
+Hypothesis: I found my glasses on the kitchen table.
+
+q065
+Premise: The company's success is dependent on its ability to attract and retain top talent.
+Hypothesis: The company's ability to attract and retain top talent is the result of its success.
+
+q089
+Premise: In many ways, the American Revolution was a direct result of the Seven Years' War.
+Hypothesis: The Seven Years' War was not the only reason for the American Revolution.
+
+q125
+Premise: It is not surprising that many people find fault with the government.
+Hypothesis: The government is not perfect.
+
+q010
+Premise: The United Nations has to have a system for monitoring compliance with human rights treaties.
+Hypothesis: The United Nations has a system for monitoring compliance with human rights treaties.
+
+q012
+Premise: The coffee was so hot that it burned his tongue.
+Hypothesis: The coffee was so hot that it scalded his tongue.
+
+q104
+Premise: I'm not sure I can do this.
+Hypothesis: I can do this.
+
+q153
+Premise: The study found that children who were read to more frequently had better reading comprehension skills.
+Hypothesis: Reading to children frequently leads to better reading comprehension skills.
+
+q024
+Premise: It is important to remember that every patient is different.
+Hypothesis: This treatment plan may not work for every patient.
+
+q210
+Premise: We need to come together and end this violence.
+Hypothesis: If we don't come together, this violence will never end.
+
+q038
+Premise: I am happy to report that the company's financial situation has improved greatly.
+Hypothesis: The company's financial situation has improved greatly.
+
+q181
+Premise: In spite of their best efforts, the doctors were unable to save the patient.
+Hypothesis: The patient died.
+
+q035
+Premise: I'm not at all sure that I want to go.
+Hypothesis: I'm certain that I don't want to go.
+
+q018
+Premise: I am confident that we will be able to achieve our goal.
+Hypothesis: Our goal is achievable.
+
+q001
+Premise: I'm not sure if I understand.
+Hypothesis: I don't understand.
+
+q096
+Premise: I don't think that the restaurant is very clean.
+Hypothesis: I think the restaurant is dirty.
+
+q085
+Premise: They discovered that the plant had, for the first time, produced a new type of flower.
+Hypothesis: The plant had never produced a new type of flower.
+
+q127
+Premise: The school will be closed tomorrow due to the storm.
+Hypothesis: The school will be closed tomorrow due to the power outage.
+
+q050
+Premise: The research shows that happy people are more likely to be successful.
+Hypothesis: Unhappy people are more likely to be successful.
+
+q128
+Premise: The main goal is to find a cure for cancer.
+Hypothesis: The main goal is to find a way to prevent cancer.
+
+q171
+Premise: I can't help but wonder what would have happened if I had made different choices.
+Hypothesis: I wonder what will happen if I make different choices.
+
+q136
+Premise: All I want for Christmas is a new pair of shoes.
+Hypothesis: I don't need anything else for Christmas, just a new pair of shoes.
+
+q163
+Premise: I always feel more comfortable when I am at home.
+Hypothesis: I never feel more comfortable than when I am at home.
+
+q074
+Premise: I wonder how he got the job.
+Hypothesis: He must have gotten the job because he's qualified.
+
+q138
+Premise: They were not able to come to an agreement, so they parted ways.
+Hypothesis: They parted ways because they could not come to an agreement.
+
+q193
+Premise: The fact that there are many different types of glass is evidence that it is a popular material.
+Hypothesis: Glass is a popular material.
+
+q152
+Premise: The cashier counted the money and then handed it back to me.
+Hypothesis: I handed the cashier the money.
+
+q116
+Premise: The rich are getting richer and the poor are getting poorer.
+Hypothesis: The middle class is getting smaller and the poor are getting poorer.
+
+q109
+Premise: The novel was well-received by critics.
+Hypothesis: The novel was a bestseller.
+
+q107
+Premise: The vote was close because many people were undecided.
+Hypothesis: The vote was close because many people abstained.
+
+q031
+Premise: The company has been in trouble for some time, and its stock prices have been falling steadily.
+Hypothesis: The company's stock prices have been falling steadily because the company has been in trouble for some time.
+
+q173
+Premise: The recent increase in violence is a result of the economic recession.
+Hypothesis: The recent increase in violence is a result of the increase in poverty.
+
+q130
+Premise: This isn't just a simple task.
+Hypothesis: This is a simple task.
+
+q004
+Premise: The government needs to be more transparent in order to gain the public's trust.
+Hypothesis: The government is not transparent.
+
+q197
+Premise: I am afraid that the meeting tomorrow will be canceled.
+Hypothesis: The meeting tomorrow will be canceled.
+
+q140
+Premise: I have to complete this report by 5 p.m.
+Hypothesis: It is 5 p.m.
+
+q028
+Premise: I'm not very concerned about it.
+Hypothesis: I'm not concerned about it.
+
+q123
+Premise: The boy had trouble hearing out of his left ear.
+Hypothesis: The boy had trouble hearing out of his right ear.
+
+q055
+Premise: It is estimated that as many as 20% of the population may suffer from some form of color blindness.
+Hypothesis: Some form of color blindness may affect as many as 20% of the population.
+
+q134
+Premise: They arrived at the hotel at 3 PM.
+Hypothesis: They departed from the hotel at 3 PM.
+
+q191
+Premise: The effects of the disease are not yet fully understood.
+Hypothesis: The disease is not yet fully understood.
+
+q095
+Premise: I think that the new software is not very user-friendly.
+Hypothesis: I think that the new software is user-friendly.
+
+q201
+Premise: In the story, the protagonist tries to save the world from destruction.
+Hypothesis: The world is in danger of destruction.
+
+q118
+Premise: I was not so much angry with her as I was disappointed.
+Hypothesis: I was angry with her.
+
+q199
+Premise: I was looking for my phone and then I realized it was in my hand.
+Hypothesis: I was looking for my keys and then I realized they were in my hand.
+
+q120
+Premise: A study conducted by researchers at the University of Michigan found that people who consume a lot of fast food are more likely to be depressed.
+Hypothesis: People who consume a lot of fast food are more likely to be depressed.
+
+q126
+Premise: In spite of the recession, many people are still going out to eat at restaurants.
+Hypothesis: Restaurants are still doing well in spite of the recession.
+
+q175
+Premise: I've been waiting for this day for years.
+Hypothesis: I've been dreading this day for years.
+
+q007
+Premise: The novel was turned into a movie that was a huge success.
+Hypothesis: The novel was a huge success.
+
+q106
+Premise: We can be sure that the future will be better than the present.
+Hypothesis: The future will be better than the present.
+
+q200
+Premise: We should always be grateful for what we have.
+Hypothesis: Being grateful is always a good thing.
+
+q135
+Premise: If I had a lot of money, I would go on a vacation.
+Hypothesis: I am going on a vacation.
+
+q066
+Premise: If you want to improve your health, you need to eat more vegetables.
+Hypothesis: You need to eat more vegetables.
+
+q182
+Premise: It is my belief that the earth is round.
+Hypothesis: I am certain that the earth is round.
+
+q072
+Premise: It is important to remember that you are not alone.
+Hypothesis: You are not alone in this struggle.
+
+q068
+Premise: I'm not going to the party because I don't know anyone there.
+Hypothesis: I'm not going to the party because I'm not invited.
+
+q099
+Premise: We can use this definition to help us see when we are acting selfishly.
+Hypothesis: We can use this definition to help us see when we are not acting selfishly.
+
+q045
+Premise: They never suspected that their new babysitter was a murderer.
+Hypothesis: The babysitter was not a murderer.
+
+q180
+Premise: All of the members of the team had to be replaced.
+Hypothesis: None of the members of the team were replaced.
+
+q011
+Premise: The proposal is that we increase our investment in the company by 10%.
+Hypothesis: We should increase our investment in the company by 10%.
+
+q189
+Premise: The poet often uses vivid imagery to create strong feelings in the reader.
+Hypothesis: The poet often uses simple language to create strong feelings in the reader.
+
+q174
+Premise: The disease is passed on by the bite of an infected mosquito.
+Hypothesis: The disease is not passed on by contact with an infected person.
+
+q076
+Premise: It is not the case that I do not want to help.
+Hypothesis: I do not want to help.
+
+q159
+Premise: I'm like a fish out of water.
+Hypothesis: I'm not used to this.
+
+q149
+Premise: We cannot simply sit by and watch as the world around us crumbles.
+Hypothesis: We must take action to prevent the world from crumbling.
+
+q063
+Premise: He says that he is not interested in the money.
+Hypothesis: He is not interested in money.
+
+q178
+Premise: In this village, there is a belief that if you leave a baby alone in the forest, the fairies will take it.
+Hypothesis: If you leave a baby alone in the forest, the fairies will take it.
+
+q160
+Premise: I can't believe I won the lottery!
+Hypothesis: I can't believe I won the raffle!
+
+q206
+Premise: We can't wait to see what will happen.
+Hypothesis: We are curious to see what will happen.
+
+q092
+Premise: The amendment made by this section shall take effect on the date of enactment of this Act.
+Hypothesis: This section amends the law.
